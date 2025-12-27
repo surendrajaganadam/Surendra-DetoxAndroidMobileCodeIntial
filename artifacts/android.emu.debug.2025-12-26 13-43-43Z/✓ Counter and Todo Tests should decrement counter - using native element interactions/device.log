@@ -1,0 +1,9 @@
+--------- beginning of main
+12-26 13:54:10.291  1521  6511 W MediaProvider: isAppCloneUserPair for user 0: false
+--------- beginning of kernel
+12-26 13:54:10.299   180   180 I logd    : logdr: UID=2000 GID=2000 PID=20203 b tail=0 logMask=99 pid=0 start=1766737450000000000ns deadline=0ns
+12-26 13:54:10.309  8733 20113 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 31911 [CONTEXT service_id=218 ]
+12-26 13:54:10.312  8733 19957 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 31911 [CONTEXT service_id=218 ]
+12-26 13:54:10.323  1521  1746 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.shell
+12-26 13:54:10.335  8733 20113 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 31911 [CONTEXT service_id=218 ]
+12-26 13:54:10.337  8733 20110 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 31911 [CONTEXT service_id=218 ]

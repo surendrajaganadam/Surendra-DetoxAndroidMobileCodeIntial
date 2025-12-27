@@ -1,0 +1,1983 @@
+19:13:43.047 detox[60505] B node_modules/.bin/detox test --configuration android.emu.debug --record-logs all
+  data: {
+    "id": "a22ddfca-a182-ceb1-1fb3-0d2db93422f2",
+    "detoxConfig": {
+      "configurationName": "android.emu.debug",
+      "apps": {
+        "default": {
+          "type": "android.apk",
+          "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk",
+          "testBinaryPath": "android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+          "build": "cd android && ./gradlew assembleDebug assembleAndroidTest -DtestBuildType=debug",
+          "reversePorts": [
+            8081
+          ]
+        }
+      },
+      "artifacts": {
+        "rootDir": "artifacts/android.emu.debug.2025-12-26 13-43-43Z",
+        "plugins": {
+          "log": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "screenshot": {
+            "enabled": true,
+            "shouldTakeAutomaticSnapshots": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "video": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "instruments": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "uiHierarchy": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          }
+        }
+      },
+      "behavior": {
+        "init": {
+          "keepLockFile": false,
+          "reinstallApp": true,
+          "exposeGlobals": true
+        },
+        "cleanup": {
+          "shutdownDevice": false
+        },
+        "launchApp": "auto"
+      },
+      "cli": {
+        "recordLogs": "all",
+        "configuration": "android.emu.debug",
+        "start": true
+      },
+      "commands": [
+        {
+          "appName": "default",
+          "build": "cd android && ./gradlew assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      ],
+      "device": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_5_API_31"
+        }
+      },
+      "logger": {
+        "level": "info",
+        "overrideConsole": true,
+        "options": {
+          "showLoggerName": true,
+          "showPid": true,
+          "showLevel": false,
+          "showMetadata": false,
+          "basepath": "/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src",
+          "prefixers": {},
+          "stringifiers": {}
+        }
+      },
+      "testRunner": {
+        "retries": 0,
+        "forwardEnv": false,
+        "detached": false,
+        "bail": false,
+        "noRetryArgs": [
+          "shard"
+        ],
+        "jest": {
+          "setupTimeout": 120000,
+          "teardownTimeout": 30000,
+          "retryAfterCircusRetries": false,
+          "reportWorkerAssign": true
+        },
+        "args": {
+          "$0": "jest",
+          "_": [],
+          "config": "e2e/jest.config.js",
+          "--": []
+        }
+      },
+      "session": {
+        "autoStart": true,
+        "debugSynchronization": 10000
+      }
+    },
+    "detoxIPCServer": "primary-60505",
+    "testResults": [],
+    "testSessionIndex": 0,
+    "workersCount": 0
+  }
+19:13:43.052 detox[60505] i Server path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + ipc.config.id /tmp/detox.primary-60505
+19:13:43.052 detox[60505] i starting server on  /tmp/detox.primary-60505 
+19:13:43.052 detox[60505] i starting TLS server false
+19:13:43.052 detox[60505] i starting server as Unix || Windows Socket
+19:13:43.054 detox[60505] i Detox server listening on localhost:62537...
+19:13:43.057 detox[60505] i Serialized the session state at: /private/var/folders/yn/1mbn89t54kl1ny18_pk9xpjr0000gn/T/a22ddfca-a182-ceb1-1fb3-0d2db93422f2.detox.json
+19:13:43.057 detox[60505] B DETOX_SKIP_POSTINSTALL="1" jest --config e2e/jest.config.js
+19:13:43.059 detox[60505] i (node:60505) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+19:13:43.387 detox[60506] i Service path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + id 
+19:13:43.388 detox[60506] i requested connection to  primary-60505 /tmp/detox.primary-60505
+19:13:43.388 detox[60506] i Connecting client on Unix Socket : /tmp/detox.primary-60505
+19:13:43.389 detox[60505] i ## socket connection to server detected ##
+19:13:43.389 detox[60506] i retrying reset
+19:13:43.389 detox[60506] i dispatching event to  primary-60505 /tmp/detox.primary-60505  :  registerContext , { id: 'secondary-60506' }
+19:13:43.390 detox[60505] i received event of :  registerContext { id: 'secondary-60506' }
+19:13:43.390 detox[60505] i dispatching event to socket  :  registerContextDone {
+  testResults: [],
+  testSessionIndex: 0,
+  unsafe_earlyTeardown: undefined
+}
+19:13:43.390 detox[60506] i ## received events ##
+19:13:43.390 detox[60506] i detected event registerContextDone { testResults: [], testSessionIndex: 0 }
+19:13:43.453 detox[60506] B e2e/starter.test.js
+19:13:43.460 detox[60506] B set up environment
+19:13:43.461 detox[60505] i received event of :  registerWorker { workerId: 'w1' }
+19:13:43.461 detox[60505] i dispatching event to socket  :  registerWorkerDone { workersCount: 1 }
+19:13:43.461 detox[60505] i broadcasting event to all known sockets listening to  /tmp/detox.primary-60505  :   sessionStateUpdate { workersCount: 1 }
+19:13:43.461 detox[60506] i dispatching event to  primary-60505 /tmp/detox.primary-60505  :  registerWorker , { workerId: 'w1' }
+19:13:43.461 detox[60506] i ## received events ##
+19:13:43.461 detox[60506] i detected event registerWorkerDone { workersCount: 1 }
+19:13:43.581 detox[60506] i ## received events ##
+19:13:43.581 detox[60506] i detected event sessionStateUpdate { workersCount: 1 }
+19:13:43.585 detox[60505] B connection :62537<->:62538
+19:13:43.586 detox[60506] i opened web socket to: ws://localhost:62537
+19:13:43.587 detox[60505] i get
+  data: {"type":"login","params":{"sessionId":"b59f7e1e-f696-006f-67e1-5ae67627fe9d","role":"tester"},"messageId":0}
+19:13:43.587 detox[60506] i send message
+  data: {"type":"login","params":{"sessionId":"b59f7e1e-f696-006f-67e1-5ae67627fe9d","role":"tester"},"messageId":0}
+19:13:43.588 detox[60505] i created session b59f7e1e-f696-006f-67e1-5ae67627fe9d
+19:13:43.588 detox[60505] i send
+  data: {
+    "type": "loginSuccess",
+    "params": {
+      "testerConnected": true,
+      "appConnected": false
+    },
+    "messageId": 0
+  }
+19:13:43.588 detox[60505] i tester joined session b59f7e1e-f696-006f-67e1-5ae67627fe9d
+19:13:43.588 detox[60506] i get message
+  data: {"type":"loginSuccess","params":{"testerConnected":true,"appConnected":false},"messageId":0}
+   
+19:13:43.610 detox[60505] i received event of :  allocateDevice {
+  deviceConfig: { type: 'android.emulator', device: { avdName: 'Pixel_5_API_31' } }
+}
+19:13:43.610 detox[60506] i dispatching event to  primary-60505 /tmp/detox.primary-60505  :  allocateDevice , {
+  deviceConfig: { type: 'android.emulator', device: { avdName: 'Pixel_5_API_31' } }
+}
+19:13:43.626 detox[60505] B init
+  args: ()
+19:13:43.628 detox[60505] E init
+19:13:43.628 detox[60505] B allocate
+  data: {
+    "type": "android.emulator",
+    "device": {
+      "avdName": "Pixel_5_API_31"
+    }
+  }
+19:13:43.774 detox[60505] i Detected emulator binary version { major: 35, minor: 4, patch: 9, toString: [Function: toString] }
+19:13:43.775 detox[60505] i "/Users/lucky/Library/Android/sdk/platform-tools/adb"  devices
+19:13:43.794 detox[60505] i List of devices attached
+emulator-5554	device
+
+
+19:13:43.795 detox[60505] i port: 5554, host: localhost
+19:13:43.803 detox[60505] i Found a matching & free device emulator-5554
+19:13:43.803 detox[60505] i settled on emulator-5554 (Pixel_5_API_31)
+  data: {
+    "id": "emulator-5554",
+    "adbName": "emulator-5554",
+    "name": "emulator-5554 (Pixel_5_API_31)"
+  }
+19:13:43.803 detox[60505] E allocate
+19:13:43.803 detox[60505] B post-allocate: emulator-5554
+  data: {
+    "id": "emulator-5554",
+    "adbName": "emulator-5554",
+    "name": "emulator-5554 (Pixel_5_API_31)"
+  }
+19:13:43.803 detox[60505] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "getprop dev.bootcomplete"
+19:13:43.857 detox[60505] i 1
+
+19:13:43.857 detox[60505] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "getprop ro.build.version.sdk"
+19:13:43.883 detox[60505] i 31
+
+19:13:43.883 detox[60505] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "settings put global animator_duration_scale 0"
+19:13:43.925 detox[60505] i 
+19:13:43.925 detox[60505] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "settings put global window_animation_scale 0"
+19:13:43.958 detox[60505] i 
+19:13:43.958 detox[60505] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "settings put global transition_animation_scale 0"
+19:13:43.988 detox[60505] i 
+19:13:43.988 detox[60505] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "dumpsys power | grep \"^[ ]*m[UW].*=\""
+19:13:44.042 detox[60505] i   mWakefulness=Awake
+  mWakefulnessChanging=false
+  mWakeLockSummary=0x0
+  mWakeUpWhenPluggedOrUnpluggedConfig=false
+  mWakeUpWhenPluggedOrUnpluggedInTheaterModeConfig=false
+  mUserActivityTimeoutOverrideFromWindowManager=-1
+  mUserInactiveOverrideFromWindowManager=false
+  mUserId=0
+  mWakeLockSummary=0x0
+  mUserInteractionBackoffMillis=60000
+
+19:13:44.042 detox[60505] E post-allocate: emulator-5554
+19:13:44.042 detox[60505] i dispatching event to socket  :  allocateDeviceDone {
+  deviceCookie: {
+    id: 'emulator-5554',
+    adbName: 'emulator-5554',
+    name: 'emulator-5554 (Pixel_5_API_31)'
+  }
+}
+19:13:44.042 detox[60506] i ## received events ##
+19:13:44.043 detox[60506] i detected event allocateDeviceDone {
+  deviceCookie: {
+    id: 'emulator-5554',
+    adbName: 'emulator-5554',
+    name: 'emulator-5554 (Pixel_5_API_31)'
+  }
+}
+19:13:44.059 detox[60506] B onBootDevice
+  args: ({"deviceId":"emulator-5554"})
+19:13:44.060 detox[60506] E onBootDevice
+19:13:44.060 detox[60506] B installUtilBinaries
+  args: ()
+19:13:44.060 detox[60506] E installUtilBinaries
+19:13:44.060 detox[60506] B selectApp
+  args: ("default")
+19:13:44.061 detox[60506] i "/Users/lucky/Library/Android/sdk/build-tools/36.0.0/aapt" dump badging "/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/android/app/build/outputs/apk/debug/app-debug.apk"
+19:13:44.090 detox[60506] i package: name='com.detoxapp' versionCode='1' versionName='1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.SYSTEM_ALERT_WINDOW'
+uses-permission: name='com.detoxapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'DetoxApp'
+application-label-af:'DetoxApp'
+application-label-am:'DetoxApp'
+application-label-ar:'DetoxApp'
+application-label-as:'DetoxApp'
+application-label-az:'DetoxApp'
+application-label-be:'DetoxApp'
+application-label-bg:'DetoxApp'
+application-label-bn:'DetoxApp'
+application-label-bs:'DetoxApp'
+application-label-ca:'DetoxApp'
+application-label-cs:'DetoxApp'
+application-label-da:'DetoxApp'
+application-label-de:'DetoxApp'
+application-label-el:'DetoxApp'
+application-label-en-AU:'DetoxApp'
+application-label-en-CA:'DetoxApp'
+application-label-en-GB:'DetoxApp'
+application-label-en-IN:'DetoxApp'
+application-label-en-XC:'DetoxApp'
+application-label-es:'DetoxApp'
+application-label-es-ES:'DetoxApp'
+application-label-es-US:'DetoxApp'
+application-label-et:'DetoxApp'
+application-label-eu:'DetoxApp'
+application-label-fa:'DetoxApp'
+application-label-fi:'DetoxApp'
+application-label-fr:'DetoxApp'
+application-label-fr-CA:'DetoxApp'
+application-label-gl:'DetoxApp'
+application-label-gu:'DetoxApp'
+application-label-hi:'DetoxApp'
+application-label-hr:'DetoxApp'
+application-label-hu:'DetoxApp'
+application-label-hy:'DetoxApp'
+application-label-in:'DetoxApp'
+application-label-is:'DetoxApp'
+application-label-it:'DetoxApp'
+application-label-iw:'DetoxApp'
+application-label-ja:'DetoxApp'
+application-label-ka:'DetoxApp'
+application-label-kk:'DetoxApp'
+application-label-km:'DetoxApp'
+application-label-kn:'DetoxApp'
+application-label-ko:'DetoxApp'
+application-label-ky:'DetoxApp'
+application-label-lo:'DetoxApp'
+application-label-lt:'DetoxApp'
+application-label-lv:'DetoxApp'
+application-label-mk:'DetoxApp'
+application-label-ml:'DetoxApp'
+application-label-mn:'DetoxApp'
+application-label-mr:'DetoxApp'
+application-label-ms:'DetoxApp'
+application-label-my:'DetoxApp'
+application-label-nb:'DetoxApp'
+application-label-ne:'DetoxApp'
+application-label-nl:'DetoxApp'
+application-label-or:'DetoxApp'
+application-label-pa:'DetoxApp'
+application-label-pl:'DetoxApp'
+application-label-pt:'DetoxApp'
+application-label-pt-BR:'DetoxApp'
+application-label-pt-PT:'DetoxApp'
+application-label-ro:'DetoxApp'
+application-label-ru:'DetoxApp'
+application-label-si:'DetoxApp'
+application-label-sk:'DetoxApp'
+application-label-sl:'DetoxApp'
+application-label-sq:'DetoxApp'
+application-label-sr:'DetoxApp'
+application-label-sr-Latn:'DetoxApp'
+application-label-sv:'DetoxApp'
+application-label-sw:'DetoxApp'
+application-label-ta:'DetoxApp'
+application-label-te:'DetoxApp'
+application-label-th:'DetoxApp'
+application-label-tl:'DetoxApp'
+application-label-tr:'DetoxApp'
+application-label-uk:'DetoxApp'
+application-label-ur:'DetoxApp'
+application-label-uz:'DetoxApp'
+application-label-vi:'DetoxApp'
+application-label-zh-CN:'DetoxApp'
+application-label-zh-HK:'DetoxApp'
+application-label-zh-TW:'DetoxApp'
+application-label-zu:'DetoxApp'
+application-icon-120:'res/mipmap-mdpi-v4/ic_launcher.png'
+application-icon-160:'res/mipmap-mdpi-v4/ic_launcher.png'
+application-icon-240:'res/mipmap-hdpi-v4/ic_launcher.png'
+application-icon-320:'res/mipmap-xhdpi-v4/ic_launcher.png'
+application-icon-480:'res/mipmap-xxhdpi-v4/ic_launcher.png'
+application-icon-640:'res/mipmap-xxxhdpi-v4/ic_launcher.png'
+application-icon-65534:'res/mipmap-mdpi-v4/ic_launcher.png'
+application: label='DetoxApp' icon='res/mipmap-mdpi-v4/ic_launcher.png'
+application-debuggable
+launchable-activity: name='com.detoxapp.MainActivity'  label='DetoxApp' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+main
+other-activities
+other-receivers
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--' 'af' 'am' 'ar' 'as' 'az' 'be' 'bg' 'bn' 'bs' 'ca' 'cs' 'da' 'de' 'el' 'en-AU' 'en-CA' 'en-GB' 'en-IN' 'en-XC' 'es' 'es-ES' 'es-US' 'et' 'eu' 'fa' 'fi' 'fr' 'fr-CA' 'gl' 'gu' 'hi' 'hr' 'hu' 'hy' 'in' 'is' 'it' 'iw' 'ja' 'ka' 'kk' 'km' 'kn' 'ko' 'ky' 'lo' 'lt' 'lv' 'mk' 'ml' 'mn' 'mr' 'ms' 'my' 'nb' 'ne' 'nl' 'or' 'pa' 'pl' 'pt' 'pt-BR' 'pt-PT' 'ro' 'ru' 'si' 'sk' 'sl' 'sq' 'sr' 'sr-Latn' 'sv' 'sw' 'ta' 'te' 'th' 'tl' 'tr' 'uk' 'ur' 'uz' 'vi' 'zh-CN' 'zh-HK' 'zh-TW' 'zu'
+densities: '120' '160' '240' '320' '480' '640' '65534'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+
+19:13:44.091 detox[60506] E selectApp
+19:13:44.091 detox[60506] B uninstallApp
+  args: ()
+19:13:44.091 detox[60506] B onBeforeUninstallApp
+  args: ({"deviceId":"emulator-5554","bundleId":"com.detoxapp"})
+19:13:44.091 detox[60506] E onBeforeUninstallApp
+19:13:44.091 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "pm list packages com.detoxapp"
+19:13:44.130 detox[60506] i package:com.detoxapp.test
+package:com.detoxapp
+
+19:13:44.131 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 uninstall com.detoxapp
+19:13:44.311 detox[60506] i Success
+
+19:13:44.311 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "pm list packages com.detoxapp.test"
+19:13:44.406 detox[60506] i package:com.detoxapp.test
+
+19:13:44.406 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 uninstall com.detoxapp.test
+19:13:44.573 detox[60506] i Success
+
+19:13:44.573 detox[60506] E uninstallApp
+19:13:44.573 detox[60506] B selectApp
+  args: ("default")
+19:13:44.574 detox[60506] B terminateApp
+  args: ()
+19:13:44.574 detox[60506] B onBeforeTerminateApp
+  args: ({"deviceId":"emulator-5554","bundleId":"com.detoxapp"})
+19:13:44.574 detox[60506] E onBeforeTerminateApp
+19:13:44.574 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "am force-stop com.detoxapp"
+19:13:44.619 detox[60506] i 
+19:13:44.619 detox[60506] B onTerminateApp
+  args: ({"deviceId":"emulator-5554","bundleId":"com.detoxapp"})
+19:13:44.619 detox[60506] E onTerminateApp
+19:13:44.619 detox[60506] E terminateApp
+19:13:44.619 detox[60506] E selectApp
+19:13:44.619 detox[60506] B installApp
+  args: ()
+19:13:44.620 detox[60506] i "/Users/lucky/Library/Android/sdk/build-tools/36.0.0/aapt" dump xmlstrings "/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/android/app/build/outputs/apk/debug/app-debug.apk" AndroidManifest.xml
+19:13:44.640 detox[60506] i String pool of 69 unique UTF-16 non-sorted strings, 69 entries and 0 styles using 3348 bytes:
+String #0: theme
+String #1: label
+String #2: icon
+String #3: name
+String #4: permission
+String #5: protectionLevel
+String #6: enabled
+String #7: debuggable
+String #8: exported
+String #9: authorities
+String #10: launchMode
+String #11: configChanges
+String #12: value
+String #13: minSdkVersion
+String #14: versionCode
+String #15: versionName
+String #16: windowSoftInputMode
+String #17: targetSdkVersion
+String #18: allowBackup
+String #19: supportsRtl
+String #20: extractNativeLibs
+String #21: usesCleartextTraffic
+String #22: directBootAware
+String #23: roundIcon
+String #24: compileSdkVersion
+String #25: compileSdkVersionCodename
+String #26: appComponentFactory
+String #27: 1.0
+String #28: 16
+String #29: action
+String #30: activity
+String #31: android
+String #32: android.intent.action.MAIN
+String #33: android.intent.category.LAUNCHER
+String #34: android.permission.DUMP
+String #35: android.permission.INTERNET
+String #36: android.permission.SYSTEM_ALERT_WINDOW
+String #37: androidx.core.app.CoreComponentFactory
+String #38: androidx.emoji2.text.EmojiCompatInitializer
+String #39: androidx.lifecycle.ProcessLifecycleInitializer
+String #40: androidx.profileinstaller.ProfileInstallReceiver
+String #41: androidx.profileinstaller.ProfileInstallerInitializer
+String #42: androidx.profileinstaller.action.BENCHMARK_OPERATION
+String #43: androidx.profileinstaller.action.INSTALL_PROFILE
+String #44: androidx.profileinstaller.action.SAVE_PROFILE
+String #45: androidx.profileinstaller.action.SKIP_FILE
+String #46: androidx.startup
+String #47: androidx.startup.InitializationProvider
+String #48: application
+String #49: category
+String #50: com.detoxapp
+String #51: com.detoxapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+String #52: com.detoxapp.MainActivity
+String #53: com.detoxapp.MainApplication
+String #54: com.detoxapp.androidx-startup
+String #55: com.facebook.react.devsupport.DevSettingsActivity
+String #56: com.facebook.soloader.enabled
+String #57: http://schemas.android.com/apk/res/android
+String #58: intent-filter
+String #59: manifest
+String #60: meta-data
+String #61: package
+String #62: permission
+String #63: platformBuildVersionCode
+String #64: platformBuildVersionName
+String #65: provider
+String #66: receiver
+String #67: uses-permission
+String #68: uses-sdk
+
+19:13:44.641 detox[60506] i "/Users/lucky/Library/Android/sdk/build-tools/36.0.0/aapt" dump xmlstrings "/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk" AndroidManifest.xml
+19:13:44.663 detox[60506] i String pool of 31 unique UTF-16 non-sorted strings, 31 entries and 0 styles using 1316 bytes:
+String #0: label
+String #1: name
+String #2: debuggable
+String #3: targetPackage
+String #4: handleProfiling
+String #5: functionalTest
+String #6: minSdkVersion
+String #7: targetSdkVersion
+String #8: extractNativeLibs
+String #9: compileSdkVersion
+String #10: compileSdkVersionCodename
+String #11: 16
+String #12: Tests for com.detoxapp
+String #13: android
+String #14: android.test.runner
+String #15: androidx.test.orchestrator
+String #16: androidx.test.runner.AndroidJUnitRunner
+String #17: androidx.test.services
+String #18: application
+String #19: com.detoxapp
+String #20: com.detoxapp.test
+String #21: com.google.android.apps.common.testing.services
+String #22: http://schemas.android.com/apk/res/android
+String #23: instrumentation
+String #24: manifest
+String #25: package
+String #26: platformBuildVersionCode
+String #27: platformBuildVersionName
+String #28: queries
+String #29: uses-library
+String #30: uses-sdk
+
+19:13:44.663 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "rm -fr /data/local/tmp/detox"
+19:13:44.702 detox[60506] i 
+19:13:44.702 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "mkdir -p /data/local/tmp/detox"
+19:13:44.732 detox[60506] i 
+19:13:44.732 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 push "/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/android/app/build/outputs/apk/debug/app-debug.apk" "/data/local/tmp/detox/Application.apk"
+19:13:45.193 detox[60506] i /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/android/app/build/outputs/apk/debug/app-debug.apk: 1 file pushed, 0 skipped. 296.3 MB/s (107742793 bytes in 0.347s)
+
+19:13:45.193 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "getprop ro.build.version.sdk"
+19:13:45.223 detox[60506] i 31
+
+19:13:45.225 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell pm install -r -g -t /data/local/tmp/detox/Application.apk
+19:13:45.501 detox[60506] i Success
+
+19:13:45.507 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell pm install -r -g -t /data/local/tmp/detox/Application.apk exited with code #0
+19:13:45.507 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 push "/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk" "/data/local/tmp/detox/Test.apk"
+19:13:45.568 detox[60506] i /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk: 1 file pushed, 0 skipped. 199.0 MB/s (335593 bytes in 0.002s)
+
+19:13:45.569 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell pm install -r -g -t /data/local/tmp/detox/Test.apk
+19:13:45.705 detox[60506] i Success
+
+19:13:45.706 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell pm install -r -g -t /data/local/tmp/detox/Test.apk exited with code #0
+19:13:45.707 detox[60506] B reverseTcpPort
+  args: (8081)
+19:13:45.707 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 reverse tcp:8081 tcp:8081
+19:13:45.736 detox[60506] i 
+19:13:45.736 detox[60506] E reverseTcpPort
+19:13:45.736 detox[60506] E installApp
+19:13:45.736 detox[60506] B selectApp
+  args: ("default")
+19:13:45.736 detox[60506] B terminateApp
+  args: ()
+19:13:45.736 detox[60506] B onBeforeTerminateApp
+  args: ({"deviceId":"emulator-5554","bundleId":"com.detoxapp"})
+19:13:45.736 detox[60506] E onBeforeTerminateApp
+19:13:45.736 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "am force-stop com.detoxapp"
+19:13:45.819 detox[60506] i 
+19:13:45.819 detox[60506] B onTerminateApp
+  args: ({"deviceId":"emulator-5554","bundleId":"com.detoxapp"})
+19:13:45.819 detox[60506] E onTerminateApp
+19:13:45.819 detox[60506] E terminateApp
+19:13:45.819 detox[60506] E selectApp
+19:13:45.820 detox[60506] E set up environment
+19:13:46.249 detox[60506] i starter.test.js is assigned to emulator-5554 (Pixel_5_API_31)
+19:13:46.249 detox[60506] B run the tests
+19:13:46.249 detox[60506] B onRunDescribeStart
+  args: ({"name":"ROOT_DESCRIBE_BLOCK"})
+19:13:46.249 detox[60506] E onRunDescribeStart
+19:13:46.250 detox[60506] B Counter and Todo Tests
+19:13:46.250 detox[60506] B onRunDescribeStart
+  args: ({"name":"Counter and Todo Tests"})
+19:13:46.250 detox[60506] E onRunDescribeStart
+19:13:46.250 detox[60506] B beforeAll
+19:13:46.250 detox[60506] E beforeAll
+19:13:46.250 detox[60506] B should display app header - using native element interactions
+19:13:46.250 detox[60506] i Counter and Todo Tests: should display app header - using native element interactions
+19:13:46.251 detox[60506] B onTestStart
+  args: ({"title":"should display app header - using native element interactions","fullName":"Counter and Todo Tests should display app header - using native element interactions","status":"running","invocations":1})
+19:13:46.251 detox[60506] i starting ADBLogcatRecording
+19:13:46.252 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -f /sdcard/191343606_0.log"
+19:13:46.252 detox[60506] E onTestStart
+19:13:46.252 detox[60506] B beforeEach
+19:13:46.252 detox[60506] E beforeEach
+19:13:46.252 detox[60506] B test_fn
+19:13:46.253 detox[60506] i send message
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForText","args":["Detox Test App",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":1}
+19:13:46.254 detox[60506] B expect element to exist
+  data: {
+    "target": {
+      "type": "Class",
+      "value": "com.wix.detox.espresso.DetoxAssertion"
+    },
+    "method": "assertMatcher",
+    "args": [
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "androidx.test.espresso.Espresso"
+          },
+          "method": "onView",
+          "args": [
+            {
+              "type": "Invocation",
+              "value": {
+                "target": {
+                  "type": "Class",
+                  "value": "com.wix.detox.espresso.DetoxMatcher"
+                },
+                "method": "matcherForText",
+                "args": [
+                  "Detox Test App",
+                  {
+                    "type": "boolean",
+                    "value": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "com.wix.detox.espresso.DetoxMatcher"
+          },
+          "method": "matcherForNotNull",
+          "args": []
+        }
+      }
+    ]
+  }
+19:13:46.255 detox[60505] i get
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForText","args":["Detox Test App",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":1}
+19:13:46.258 detox[60505] i send
+  data: {
+    "type": "serverError",
+    "params": {
+      "error": {
+        "name": "DetoxRuntimeError",
+        "message": "Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 1\n}",
+        "stack": "DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 1\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"
+      }
+    },
+    "messageId": 1
+  }
+19:13:46.261 detox[60506] i get message
+  data: {"type":"serverError","params":{"error":{"name":"DetoxRuntimeError","message":"Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 1\n}","stack":"DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 1\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"}},"messageId":1}
+   
+19:13:46.261 detox[60506] i Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 1
+}
+19:13:46.261 detox[60506] E expect element to exist
+  error: Detox can't seem to connect to the test app(s)!
+  
+  HINT: 
+  
+  Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+  Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+  
+  ---
+  The following package could not be delivered:
+  
+  {
+    type: 'invoke',
+    params: [Object],
+    messageId: 1
+  }
+      at Object.toExist (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js:15:56)
+      at Generator.next (<anonymous>)
+      at asyncGeneratorStep (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at new Promise (<anonymous>)
+      at Object.<anonymous> (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+      at Promise.then.completed (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:298:28)
+      at new Promise (<anonymous>)
+      at callAsyncCircusFn (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:231:10)
+      at _callCircusTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:316:40)
+      at processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at _runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:252:3)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:126:9)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:121:9)
+      at run (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:71:3)
+      at runAndTransformResultsToJestFormat (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+      at jestAdapter (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+      at runTestInternal (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:367:16)
+      at runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:444:34)
+19:13:46.261 detox[60506] i Test attempted: Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 1
+}
+19:13:46.262 detox[60506] E test_fn
+19:13:46.262 detox[60506] B onTestDone
+  args: ({"title":"should display app header - using native element interactions","fullName":"Counter and Todo Tests should display app header - using native element interactions","status":"passed","invocations":1})
+19:13:46.262 detox[60506] i stopping ADBLogcatRecording
+19:13:46.553 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell du /sdcard/191343606_0.log
+19:13:46.596 detox[60506] i 4	/sdcard/191343606_0.log
+
+19:13:46.596 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "date +\"%m-%d %T.000\""
+19:13:46.629 detox[60506] i 12-26 13:54:09.000
+
+19:13:46.630 detox[60506] i sending SIGINT to: /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell logcat -f /sdcard/191343606_0.log
+19:13:46.631 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -f /sdcard/191343606_0.log" terminated with SIGINT
+19:13:46.632 detox[60506] E onTestDone
+19:13:46.632 detox[60506] E should display app header - using native element interactions
+19:13:46.632 detox[60506] i Counter and Todo Tests: should display app header - using native element interactions [OK]
+19:13:46.633 detox[60506] B should display counter with initial value 0 - using native element interactions
+19:13:46.633 detox[60506] i Counter and Todo Tests: should display counter with initial value 0 - using native element interactions
+19:13:46.633 detox[60506] B onTestStart
+  args: ({"title":"should display counter with initial value 0 - using native element interactions","fullName":"Counter and Todo Tests should display counter with initial value 0 - using native element interactions","status":"running","invocations":1})
+19:13:46.633 detox[60506] i starting ADBLogcatRecording
+19:13:46.633 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:09.000\" -f /sdcard/191343606_1.log"
+19:13:46.633 detox[60506] E onTestStart
+19:13:46.633 detox[60506] B beforeEach
+19:13:46.634 detox[60505] i get
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["counterValue",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":2}
+19:13:46.634 detox[60506] E beforeEach
+19:13:46.634 detox[60506] B test_fn
+19:13:46.634 detox[60506] i send message
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["counterValue",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":2}
+19:13:46.634 detox[60506] B expect element to exist
+  data: {
+    "target": {
+      "type": "Class",
+      "value": "com.wix.detox.espresso.DetoxAssertion"
+    },
+    "method": "assertMatcher",
+    "args": [
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "androidx.test.espresso.Espresso"
+          },
+          "method": "onView",
+          "args": [
+            {
+              "type": "Invocation",
+              "value": {
+                "target": {
+                  "type": "Class",
+                  "value": "com.wix.detox.espresso.DetoxMatcher"
+                },
+                "method": "matcherForTestId",
+                "args": [
+                  "counterValue",
+                  {
+                    "type": "boolean",
+                    "value": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "com.wix.detox.espresso.DetoxMatcher"
+          },
+          "method": "matcherForNotNull",
+          "args": []
+        }
+      }
+    ]
+  }
+19:13:46.635 detox[60505] i send
+  data: {
+    "type": "serverError",
+    "params": {
+      "error": {
+        "name": "DetoxRuntimeError",
+        "message": "Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 2\n}",
+        "stack": "DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 2\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"
+      }
+    },
+    "messageId": 2
+  }
+19:13:46.635 detox[60506] i saving ADBLogcatRecording to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should display app header - using native element interactions/device.log
+19:13:46.635 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 pull "/sdcard/191343606_0.log" "artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should display app header - using native element interactions/device.log"
+19:13:46.636 detox[60506] i get message
+  data: {"type":"serverError","params":{"error":{"name":"DetoxRuntimeError","message":"Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 2\n}","stack":"DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 2\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"}},"messageId":2}
+   
+19:13:46.636 detox[60506] i Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 2
+}
+19:13:46.636 detox[60506] E expect element to exist
+  error: Detox can't seem to connect to the test app(s)!
+  
+  HINT: 
+  
+  Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+  Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+  
+  ---
+  The following package could not be delivered:
+  
+  {
+    type: 'invoke',
+    params: [Object],
+    messageId: 2
+  }
+      at Object.toExist (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js:24:52)
+      at Generator.next (<anonymous>)
+      at asyncGeneratorStep (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at new Promise (<anonymous>)
+      at Object.<anonymous> (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+      at Promise.then.completed (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:298:28)
+      at new Promise (<anonymous>)
+      at callAsyncCircusFn (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:231:10)
+      at _callCircusTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:316:40)
+      at processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at _runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:252:3)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:126:9)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:121:9)
+      at run (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:71:3)
+      at runAndTransformResultsToJestFormat (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+      at jestAdapter (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+      at runTestInternal (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:367:16)
+      at runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:444:34)
+19:13:46.636 detox[60506] i Test attempted: Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 2
+}
+19:13:46.636 detox[60506] E test_fn
+19:13:46.637 detox[60506] B onTestDone
+  args: ({"title":"should display counter with initial value 0 - using native element interactions","fullName":"Counter and Todo Tests should display counter with initial value 0 - using native element interactions","status":"passed","invocations":1})
+19:13:46.637 detox[60506] i stopping ADBLogcatRecording
+19:13:46.667 detox[60506] i /sdcard/191343606_0.log: 1 file pulled, 0 skipped. 4.2 MB/s (33321 bytes in 0.007s)
+
+19:13:46.667 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "rm  \"/sdcard/191343606_0.log\""
+19:13:46.715 detox[60506] i 
+19:13:46.934 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell du /sdcard/191343606_1.log
+19:13:46.979 detox[60506] i 4	/sdcard/191343606_1.log
+
+19:13:46.979 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "date +\"%m-%d %T.000\""
+19:13:47.008 detox[60506] i 12-26 13:54:09.000
+
+19:13:47.010 detox[60506] i sending SIGINT to: /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell logcat -T "12-26 13:54:09.000" -f /sdcard/191343606_1.log
+19:13:47.010 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:09.000\" -f /sdcard/191343606_1.log" terminated with SIGINT
+19:13:47.010 detox[60506] E onTestDone
+19:13:47.010 detox[60506] E should display counter with initial value 0 - using native element interactions
+19:13:47.011 detox[60506] i Counter and Todo Tests: should display counter with initial value 0 - using native element interactions [OK]
+19:13:47.011 detox[60506] B should increment counter - using native element interactions
+19:13:47.011 detox[60506] i Counter and Todo Tests: should increment counter - using native element interactions
+19:13:47.011 detox[60506] B onTestStart
+  args: ({"title":"should increment counter - using native element interactions","fullName":"Counter and Todo Tests should increment counter - using native element interactions","status":"running","invocations":1})
+19:13:47.011 detox[60506] i starting ADBLogcatRecording
+19:13:47.012 detox[60505] i get
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["incrementButton",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":3}
+19:13:47.012 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:09.000\" -f /sdcard/191343606_2.log"
+19:13:47.012 detox[60506] E onTestStart
+19:13:47.012 detox[60506] B beforeEach
+19:13:47.012 detox[60506] E beforeEach
+19:13:47.012 detox[60506] B test_fn
+19:13:47.012 detox[60506] i send message
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["incrementButton",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":3}
+19:13:47.012 detox[60506] B expect element to exist
+  data: {
+    "target": {
+      "type": "Class",
+      "value": "com.wix.detox.espresso.DetoxAssertion"
+    },
+    "method": "assertMatcher",
+    "args": [
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "androidx.test.espresso.Espresso"
+          },
+          "method": "onView",
+          "args": [
+            {
+              "type": "Invocation",
+              "value": {
+                "target": {
+                  "type": "Class",
+                  "value": "com.wix.detox.espresso.DetoxMatcher"
+                },
+                "method": "matcherForTestId",
+                "args": [
+                  "incrementButton",
+                  {
+                    "type": "boolean",
+                    "value": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "com.wix.detox.espresso.DetoxMatcher"
+          },
+          "method": "matcherForNotNull",
+          "args": []
+        }
+      }
+    ]
+  }
+19:13:47.012 detox[60506] i saving ADBLogcatRecording to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should display counter with initial value 0 - using native element interactions/device.log
+19:13:47.012 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 pull "/sdcard/191343606_1.log" "artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should display counter with initial value 0 - using native element interactions/device.log"
+19:13:47.013 detox[60505] i send
+  data: {
+    "type": "serverError",
+    "params": {
+      "error": {
+        "name": "DetoxRuntimeError",
+        "message": "Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 3\n}",
+        "stack": "DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 3\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"
+      }
+    },
+    "messageId": 3
+  }
+19:13:47.013 detox[60506] i get message
+  data: {"type":"serverError","params":{"error":{"name":"DetoxRuntimeError","message":"Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 3\n}","stack":"DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 3\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"}},"messageId":3}
+   
+19:13:47.013 detox[60506] i Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 3
+}
+19:13:47.013 detox[60506] E expect element to exist
+  error: Detox can't seem to connect to the test app(s)!
+  
+  HINT: 
+  
+  Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+  Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+  
+  ---
+  The following package could not be delivered:
+  
+  {
+    type: 'invoke',
+    params: [Object],
+    messageId: 3
+  }
+      at Object.toExist (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js:32:55)
+      at Generator.next (<anonymous>)
+      at asyncGeneratorStep (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at new Promise (<anonymous>)
+      at Object.<anonymous> (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+      at Promise.then.completed (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:298:28)
+      at new Promise (<anonymous>)
+      at callAsyncCircusFn (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:231:10)
+      at _callCircusTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:316:40)
+      at processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at _runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:252:3)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:126:9)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:121:9)
+      at run (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:71:3)
+      at runAndTransformResultsToJestFormat (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+      at jestAdapter (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+      at runTestInternal (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:367:16)
+      at runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:444:34)
+19:13:47.013 detox[60506] i Test attempted: Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 3
+}
+19:13:47.013 detox[60506] E test_fn
+19:13:47.014 detox[60506] B onTestDone
+  args: ({"title":"should increment counter - using native element interactions","fullName":"Counter and Todo Tests should increment counter - using native element interactions","status":"passed","invocations":1})
+19:13:47.014 detox[60506] i stopping ADBLogcatRecording
+19:13:47.037 detox[60506] i /sdcard/191343606_1.log: 1 file pulled, 0 skipped. 2.6 MB/s (3745 bytes in 0.001s)
+
+19:13:47.037 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "rm  \"/sdcard/191343606_1.log\""
+19:13:47.073 detox[60506] i 
+19:13:47.314 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell du /sdcard/191343606_2.log
+19:13:47.343 detox[60506] i 4	/sdcard/191343606_2.log
+
+19:13:47.343 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "date +\"%m-%d %T.000\""
+19:13:47.374 detox[60506] i 12-26 13:54:10.000
+
+19:13:47.375 detox[60506] i sending SIGINT to: /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell logcat -T "12-26 13:54:09.000" -f /sdcard/191343606_2.log
+19:13:47.376 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:09.000\" -f /sdcard/191343606_2.log" terminated with SIGINT
+19:13:47.376 detox[60506] E onTestDone
+19:13:47.376 detox[60506] E should increment counter - using native element interactions
+19:13:47.376 detox[60506] i Counter and Todo Tests: should increment counter - using native element interactions [OK]
+19:13:47.376 detox[60506] B should decrement counter - using native element interactions
+19:13:47.376 detox[60506] i Counter and Todo Tests: should decrement counter - using native element interactions
+19:13:47.376 detox[60506] B onTestStart
+  args: ({"title":"should decrement counter - using native element interactions","fullName":"Counter and Todo Tests should decrement counter - using native element interactions","status":"running","invocations":1})
+19:13:47.377 detox[60506] i starting ADBLogcatRecording
+19:13:47.377 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:10.000\" -f /sdcard/191343606_3.log"
+19:13:47.377 detox[60506] E onTestStart
+19:13:47.377 detox[60506] B beforeEach
+19:13:47.377 detox[60506] E beforeEach
+19:13:47.377 detox[60506] B test_fn
+19:13:47.377 detox[60506] i send message
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["decrementButton",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":4}
+19:13:47.378 detox[60505] i get
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["decrementButton",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":4}
+19:13:47.378 detox[60505] i send
+  data: {
+    "type": "serverError",
+    "params": {
+      "error": {
+        "name": "DetoxRuntimeError",
+        "message": "Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 4\n}",
+        "stack": "DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 4\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"
+      }
+    },
+    "messageId": 4
+  }
+19:13:47.378 detox[60506] B expect element to exist
+  data: {
+    "target": {
+      "type": "Class",
+      "value": "com.wix.detox.espresso.DetoxAssertion"
+    },
+    "method": "assertMatcher",
+    "args": [
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "androidx.test.espresso.Espresso"
+          },
+          "method": "onView",
+          "args": [
+            {
+              "type": "Invocation",
+              "value": {
+                "target": {
+                  "type": "Class",
+                  "value": "com.wix.detox.espresso.DetoxMatcher"
+                },
+                "method": "matcherForTestId",
+                "args": [
+                  "decrementButton",
+                  {
+                    "type": "boolean",
+                    "value": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "com.wix.detox.espresso.DetoxMatcher"
+          },
+          "method": "matcherForNotNull",
+          "args": []
+        }
+      }
+    ]
+  }
+19:13:47.378 detox[60506] i saving ADBLogcatRecording to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should increment counter - using native element interactions/device.log
+19:13:47.378 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 pull "/sdcard/191343606_2.log" "artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should increment counter - using native element interactions/device.log"
+19:13:47.378 detox[60506] i get message
+  data: {"type":"serverError","params":{"error":{"name":"DetoxRuntimeError","message":"Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 4\n}","stack":"DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 4\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"}},"messageId":4}
+   
+19:13:47.379 detox[60506] i Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 4
+}
+19:13:47.379 detox[60506] E expect element to exist
+  error: Detox can't seem to connect to the test app(s)!
+  
+  HINT: 
+  
+  Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+  Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+  
+  ---
+  The following package could not be delivered:
+  
+  {
+    type: 'invoke',
+    params: [Object],
+    messageId: 4
+  }
+      at Object.toExist (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js:46:55)
+      at Generator.next (<anonymous>)
+      at asyncGeneratorStep (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at new Promise (<anonymous>)
+      at Object.<anonymous> (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+      at Promise.then.completed (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:298:28)
+      at new Promise (<anonymous>)
+      at callAsyncCircusFn (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:231:10)
+      at _callCircusTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:316:40)
+      at _runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:252:3)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:126:9)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:121:9)
+      at run (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:71:3)
+      at runAndTransformResultsToJestFormat (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+      at jestAdapter (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+      at runTestInternal (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:367:16)
+      at runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:444:34)
+19:13:47.379 detox[60506] i Test attempted: Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 4
+}
+19:13:47.379 detox[60506] E test_fn
+19:13:47.379 detox[60506] B onTestDone
+  args: ({"title":"should decrement counter - using native element interactions","fullName":"Counter and Todo Tests should decrement counter - using native element interactions","status":"passed","invocations":1})
+19:13:47.379 detox[60506] i stopping ADBLogcatRecording
+19:13:47.401 detox[60506] i /sdcard/191343606_2.log: 1 file pulled, 0 skipped. 3.3 MB/s (5076 bytes in 0.001s)
+
+19:13:47.402 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "rm  \"/sdcard/191343606_2.log\""
+19:13:47.434 detox[60506] i 
+19:13:47.679 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell du /sdcard/191343606_3.log
+19:13:47.709 detox[60506] i 4	/sdcard/191343606_3.log
+
+19:13:47.709 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "date +\"%m-%d %T.000\""
+19:13:47.736 detox[60506] i 12-26 13:54:10.000
+
+19:13:47.737 detox[60506] i sending SIGINT to: /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell logcat -T "12-26 13:54:10.000" -f /sdcard/191343606_3.log
+19:13:47.738 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:10.000\" -f /sdcard/191343606_3.log" terminated with SIGINT
+19:13:47.738 detox[60506] E onTestDone
+19:13:47.738 detox[60506] E should decrement counter - using native element interactions
+19:13:47.738 detox[60506] i Counter and Todo Tests: should decrement counter - using native element interactions [OK]
+19:13:47.739 detox[60506] B should reset counter - using native element interactions
+19:13:47.739 detox[60506] i Counter and Todo Tests: should reset counter - using native element interactions
+19:13:47.739 detox[60506] B onTestStart
+  args: ({"title":"should reset counter - using native element interactions","fullName":"Counter and Todo Tests should reset counter - using native element interactions","status":"running","invocations":1})
+19:13:47.739 detox[60506] i starting ADBLogcatRecording
+19:13:47.739 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:10.000\" -f /sdcard/191343606_4.log"
+19:13:47.739 detox[60506] E onTestStart
+19:13:47.739 detox[60506] B beforeEach
+19:13:47.739 detox[60506] E beforeEach
+19:13:47.739 detox[60506] B test_fn
+19:13:47.740 detox[60505] i get
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["resetButton",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":5}
+19:13:47.740 detox[60505] i send
+  data: {
+    "type": "serverError",
+    "params": {
+      "error": {
+        "name": "DetoxRuntimeError",
+        "message": "Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 5\n}",
+        "stack": "DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 5\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"
+      }
+    },
+    "messageId": 5
+  }
+19:13:47.740 detox[60506] i send message
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["resetButton",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":5}
+19:13:47.740 detox[60506] B expect element to exist
+  data: {
+    "target": {
+      "type": "Class",
+      "value": "com.wix.detox.espresso.DetoxAssertion"
+    },
+    "method": "assertMatcher",
+    "args": [
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "androidx.test.espresso.Espresso"
+          },
+          "method": "onView",
+          "args": [
+            {
+              "type": "Invocation",
+              "value": {
+                "target": {
+                  "type": "Class",
+                  "value": "com.wix.detox.espresso.DetoxMatcher"
+                },
+                "method": "matcherForTestId",
+                "args": [
+                  "resetButton",
+                  {
+                    "type": "boolean",
+                    "value": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "com.wix.detox.espresso.DetoxMatcher"
+          },
+          "method": "matcherForNotNull",
+          "args": []
+        }
+      }
+    ]
+  }
+19:13:47.740 detox[60506] i saving ADBLogcatRecording to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should decrement counter - using native element interactions/device.log
+19:13:47.740 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 pull "/sdcard/191343606_3.log" "artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should decrement counter - using native element interactions/device.log"
+19:13:47.741 detox[60506] i get message
+  data: {"type":"serverError","params":{"error":{"name":"DetoxRuntimeError","message":"Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 5\n}","stack":"DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 5\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"}},"messageId":5}
+   
+19:13:47.741 detox[60506] i Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 5
+}
+19:13:47.741 detox[60506] E expect element to exist
+  error: Detox can't seem to connect to the test app(s)!
+  
+  HINT: 
+  
+  Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+  Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+  
+  ---
+  The following package could not be delivered:
+  
+  {
+    type: 'invoke',
+    params: [Object],
+    messageId: 5
+  }
+      at Object.toExist (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js:54:51)
+      at Generator.next (<anonymous>)
+      at asyncGeneratorStep (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at new Promise (<anonymous>)
+      at Object.<anonymous> (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+      at Promise.then.completed (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:298:28)
+      at new Promise (<anonymous>)
+      at callAsyncCircusFn (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:231:10)
+      at _callCircusTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:316:40)
+      at _runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:252:3)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:126:9)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:121:9)
+      at run (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:71:3)
+      at runAndTransformResultsToJestFormat (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+      at jestAdapter (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+      at runTestInternal (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:367:16)
+      at runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:444:34)
+19:13:47.741 detox[60506] i Test attempted: Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 5
+}
+19:13:47.742 detox[60506] E test_fn
+19:13:47.742 detox[60506] B onTestDone
+  args: ({"title":"should reset counter - using native element interactions","fullName":"Counter and Todo Tests should reset counter - using native element interactions","status":"passed","invocations":1})
+19:13:47.742 detox[60506] i stopping ADBLogcatRecording
+19:13:47.765 detox[60506] i /sdcard/191343606_3.log: 1 file pulled, 0 skipped. 1.3 MB/s (1389 bytes in 0.001s)
+
+19:13:47.765 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "rm  \"/sdcard/191343606_3.log\""
+19:13:47.797 detox[60506] i 
+19:13:48.040 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell du /sdcard/191343606_4.log
+19:13:48.070 detox[60506] i 4	/sdcard/191343606_4.log
+
+19:13:48.070 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "date +\"%m-%d %T.000\""
+19:13:48.096 detox[60506] i 12-26 13:54:10.000
+
+19:13:48.097 detox[60506] i sending SIGINT to: /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell logcat -T "12-26 13:54:10.000" -f /sdcard/191343606_4.log
+19:13:48.098 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:10.000\" -f /sdcard/191343606_4.log" terminated with SIGINT
+19:13:48.098 detox[60506] E onTestDone
+19:13:48.098 detox[60506] E should reset counter - using native element interactions
+19:13:48.098 detox[60506] i Counter and Todo Tests: should reset counter - using native element interactions [OK]
+19:13:48.098 detox[60506] B should find todo input - using native element interactions
+19:13:48.099 detox[60506] i Counter and Todo Tests: should find todo input - using native element interactions
+19:13:48.099 detox[60506] B onTestStart
+  args: ({"title":"should find todo input - using native element interactions","fullName":"Counter and Todo Tests should find todo input - using native element interactions","status":"running","invocations":1})
+19:13:48.099 detox[60506] i starting ADBLogcatRecording
+19:13:48.099 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:10.000\" -f /sdcard/191343606_5.log"
+19:13:48.099 detox[60506] E onTestStart
+19:13:48.099 detox[60506] B beforeEach
+19:13:48.099 detox[60506] E beforeEach
+19:13:48.099 detox[60506] B test_fn
+19:13:48.100 detox[60505] i get
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["todoInput",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":6}
+19:13:48.100 detox[60505] i send
+  data: {
+    "type": "serverError",
+    "params": {
+      "error": {
+        "name": "DetoxRuntimeError",
+        "message": "Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 6\n}",
+        "stack": "DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 6\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"
+      }
+    },
+    "messageId": 6
+  }
+19:13:48.100 detox[60506] i send message
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["todoInput",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":6}
+19:13:48.100 detox[60506] B expect element to exist
+  data: {
+    "target": {
+      "type": "Class",
+      "value": "com.wix.detox.espresso.DetoxAssertion"
+    },
+    "method": "assertMatcher",
+    "args": [
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "androidx.test.espresso.Espresso"
+          },
+          "method": "onView",
+          "args": [
+            {
+              "type": "Invocation",
+              "value": {
+                "target": {
+                  "type": "Class",
+                  "value": "com.wix.detox.espresso.DetoxMatcher"
+                },
+                "method": "matcherForTestId",
+                "args": [
+                  "todoInput",
+                  {
+                    "type": "boolean",
+                    "value": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "com.wix.detox.espresso.DetoxMatcher"
+          },
+          "method": "matcherForNotNull",
+          "args": []
+        }
+      }
+    ]
+  }
+19:13:48.100 detox[60506] i saving ADBLogcatRecording to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should reset counter - using native element interactions/device.log
+19:13:48.100 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 pull "/sdcard/191343606_4.log" "artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should reset counter - using native element interactions/device.log"
+19:13:48.100 detox[60506] i get message
+  data: {"type":"serverError","params":{"error":{"name":"DetoxRuntimeError","message":"Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 6\n}","stack":"DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 6\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"}},"messageId":6}
+   
+19:13:48.101 detox[60506] i Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 6
+}
+19:13:48.101 detox[60506] E expect element to exist
+  error: Detox can't seem to connect to the test app(s)!
+  
+  HINT: 
+  
+  Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+  Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+  
+  ---
+  The following package could not be delivered:
+  
+  {
+    type: 'invoke',
+    params: [Object],
+    messageId: 6
+  }
+      at Object.toExist (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js:62:49)
+      at Generator.next (<anonymous>)
+      at asyncGeneratorStep (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at new Promise (<anonymous>)
+      at Object.<anonymous> (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+      at Promise.then.completed (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:298:28)
+      at new Promise (<anonymous>)
+      at callAsyncCircusFn (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:231:10)
+      at _callCircusTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:316:40)
+      at _runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:252:3)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:126:9)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:121:9)
+      at run (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:71:3)
+      at runAndTransformResultsToJestFormat (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+      at jestAdapter (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+      at runTestInternal (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:367:16)
+      at runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:444:34)
+19:13:48.101 detox[60506] i Test attempted: Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 6
+}
+19:13:48.101 detox[60506] E test_fn
+19:13:48.101 detox[60506] B onTestDone
+  args: ({"title":"should find todo input - using native element interactions","fullName":"Counter and Todo Tests should find todo input - using native element interactions","status":"passed","invocations":1})
+19:13:48.101 detox[60506] i stopping ADBLogcatRecording
+19:13:48.125 detox[60506] i /sdcard/191343606_4.log: 1 file pulled, 0 skipped. 1.5 MB/s (2801 bytes in 0.002s)
+
+19:13:48.125 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "rm  \"/sdcard/191343606_4.log\""
+19:13:48.154 detox[60506] i 
+19:13:48.401 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell du /sdcard/191343606_5.log
+19:13:48.433 detox[60506] i 4	/sdcard/191343606_5.log
+
+19:13:48.433 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "date +\"%m-%d %T.000\""
+19:13:48.460 detox[60506] i 12-26 13:54:11.000
+
+19:13:48.461 detox[60506] i sending SIGINT to: /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell logcat -T "12-26 13:54:10.000" -f /sdcard/191343606_5.log
+19:13:48.462 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:10.000\" -f /sdcard/191343606_5.log" terminated with SIGINT
+19:13:48.462 detox[60506] E onTestDone
+19:13:48.462 detox[60506] E should find todo input - using native element interactions
+19:13:48.462 detox[60506] i Counter and Todo Tests: should find todo input - using native element interactions [OK]
+19:13:48.462 detox[60506] B should find add button - using native element interactions
+19:13:48.462 detox[60506] i Counter and Todo Tests: should find add button - using native element interactions
+19:13:48.463 detox[60506] B onTestStart
+  args: ({"title":"should find add button - using native element interactions","fullName":"Counter and Todo Tests should find add button - using native element interactions","status":"running","invocations":1})
+19:13:48.463 detox[60506] i starting ADBLogcatRecording
+19:13:48.463 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:11.000\" -f /sdcard/191343606_6.log"
+19:13:48.463 detox[60506] E onTestStart
+19:13:48.463 detox[60506] B beforeEach
+19:13:48.463 detox[60506] E beforeEach
+19:13:48.463 detox[60506] B test_fn
+19:13:48.464 detox[60505] i get
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["addButton",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":7}
+19:13:48.464 detox[60505] i send
+  data: {
+    "type": "serverError",
+    "params": {
+      "error": {
+        "name": "DetoxRuntimeError",
+        "message": "Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 7\n}",
+        "stack": "DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 7\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"
+      }
+    },
+    "messageId": 7
+  }
+19:13:48.464 detox[60506] i send message
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["addButton",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":7}
+19:13:48.464 detox[60506] B expect element to exist
+  data: {
+    "target": {
+      "type": "Class",
+      "value": "com.wix.detox.espresso.DetoxAssertion"
+    },
+    "method": "assertMatcher",
+    "args": [
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "androidx.test.espresso.Espresso"
+          },
+          "method": "onView",
+          "args": [
+            {
+              "type": "Invocation",
+              "value": {
+                "target": {
+                  "type": "Class",
+                  "value": "com.wix.detox.espresso.DetoxMatcher"
+                },
+                "method": "matcherForTestId",
+                "args": [
+                  "addButton",
+                  {
+                    "type": "boolean",
+                    "value": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "com.wix.detox.espresso.DetoxMatcher"
+          },
+          "method": "matcherForNotNull",
+          "args": []
+        }
+      }
+    ]
+  }
+19:13:48.464 detox[60506] i saving ADBLogcatRecording to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should find todo input - using native element interactions/device.log
+19:13:48.464 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 pull "/sdcard/191343606_5.log" "artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should find todo input - using native element interactions/device.log"
+19:13:48.465 detox[60506] i get message
+  data: {"type":"serverError","params":{"error":{"name":"DetoxRuntimeError","message":"Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 7\n}","stack":"DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 7\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"}},"messageId":7}
+   
+19:13:48.465 detox[60506] i Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 7
+}
+19:13:48.465 detox[60506] E expect element to exist
+  error: Detox can't seem to connect to the test app(s)!
+  
+  HINT: 
+  
+  Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+  Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+  
+  ---
+  The following package could not be delivered:
+  
+  {
+    type: 'invoke',
+    params: [Object],
+    messageId: 7
+  }
+      at Object.toExist (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js:70:49)
+      at Generator.next (<anonymous>)
+      at asyncGeneratorStep (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at new Promise (<anonymous>)
+      at Object.<anonymous> (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+      at Promise.then.completed (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:298:28)
+      at new Promise (<anonymous>)
+      at callAsyncCircusFn (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:231:10)
+      at _callCircusTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:316:40)
+      at processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at _runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:252:3)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:126:9)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:121:9)
+      at run (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:71:3)
+      at runAndTransformResultsToJestFormat (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+      at jestAdapter (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+      at runTestInternal (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:367:16)
+      at runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:444:34)
+19:13:48.465 detox[60506] i Test attempted: Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 7
+}
+19:13:48.465 detox[60506] E test_fn
+19:13:48.465 detox[60506] B onTestDone
+  args: ({"title":"should find add button - using native element interactions","fullName":"Counter and Todo Tests should find add button - using native element interactions","status":"passed","invocations":1})
+19:13:48.465 detox[60506] i stopping ADBLogcatRecording
+19:13:48.489 detox[60506] i /sdcard/191343606_5.log: 1 file pulled, 0 skipped. 2.3 MB/s (4213 bytes in 0.002s)
+
+19:13:48.489 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "rm  \"/sdcard/191343606_5.log\""
+19:13:48.519 detox[60506] i 
+19:13:48.764 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell du /sdcard/191343606_6.log
+19:13:48.794 detox[60506] i 4	/sdcard/191343606_6.log
+
+19:13:48.794 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "date +\"%m-%d %T.000\""
+19:13:48.819 detox[60506] i 12-26 13:54:11.000
+
+19:13:48.821 detox[60506] i sending SIGINT to: /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell logcat -T "12-26 13:54:11.000" -f /sdcard/191343606_6.log
+19:13:48.821 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:11.000\" -f /sdcard/191343606_6.log" terminated with SIGINT
+19:13:48.821 detox[60506] E onTestDone
+19:13:48.821 detox[60506] E should find add button - using native element interactions
+19:13:48.821 detox[60506] i Counter and Todo Tests: should find add button - using native element interactions [OK]
+19:13:48.822 detox[60506] B should show empty list message - using native element interactions
+19:13:48.822 detox[60506] i Counter and Todo Tests: should show empty list message - using native element interactions
+19:13:48.822 detox[60506] B onTestStart
+  args: ({"title":"should show empty list message - using native element interactions","fullName":"Counter and Todo Tests should show empty list message - using native element interactions","status":"running","invocations":1})
+19:13:48.822 detox[60506] i starting ADBLogcatRecording
+19:13:48.822 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:11.000\" -f /sdcard/191343606_7.log"
+19:13:48.823 detox[60505] i get
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["emptyList",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":8}
+19:13:48.823 detox[60505] i send
+  data: {
+    "type": "serverError",
+    "params": {
+      "error": {
+        "name": "DetoxRuntimeError",
+        "message": "Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 8\n}",
+        "stack": "DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 8\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"
+      }
+    },
+    "messageId": 8
+  }
+19:13:48.823 detox[60506] E onTestStart
+19:13:48.823 detox[60506] B beforeEach
+19:13:48.823 detox[60506] E beforeEach
+19:13:48.823 detox[60506] B test_fn
+19:13:48.823 detox[60506] i send message
+  data: {"type":"invoke","params":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxAssertion"},"method":"assertMatcher","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"androidx.test.espresso.Espresso"},"method":"onView","args":[{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForTestId","args":["emptyList",{"type":"boolean","value":false}]}}]}},{"type":"Invocation","value":{"target":{"type":"Class","value":"com.wix.detox.espresso.DetoxMatcher"},"method":"matcherForNotNull","args":[]}}]},"messageId":8}
+19:13:48.823 detox[60506] B expect element to exist
+  data: {
+    "target": {
+      "type": "Class",
+      "value": "com.wix.detox.espresso.DetoxAssertion"
+    },
+    "method": "assertMatcher",
+    "args": [
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "androidx.test.espresso.Espresso"
+          },
+          "method": "onView",
+          "args": [
+            {
+              "type": "Invocation",
+              "value": {
+                "target": {
+                  "type": "Class",
+                  "value": "com.wix.detox.espresso.DetoxMatcher"
+                },
+                "method": "matcherForTestId",
+                "args": [
+                  "emptyList",
+                  {
+                    "type": "boolean",
+                    "value": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "Invocation",
+        "value": {
+          "target": {
+            "type": "Class",
+            "value": "com.wix.detox.espresso.DetoxMatcher"
+          },
+          "method": "matcherForNotNull",
+          "args": []
+        }
+      }
+    ]
+  }
+19:13:48.823 detox[60506] i saving ADBLogcatRecording to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should find add button - using native element interactions/device.log
+19:13:48.823 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 pull "/sdcard/191343606_6.log" "artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should find add button - using native element interactions/device.log"
+19:13:48.824 detox[60506] i get message
+  data: {"type":"serverError","params":{"error":{"name":"DetoxRuntimeError","message":"Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 8\n}","stack":"DetoxRuntimeError: Detox can't seem to connect to the test app(s)!\n\nHINT: \n\nHave you forgotten to call 'device.launchApp()' in the beginning of your test?\nRefer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs\n\n---\nThe following package could not be delivered:\n\n{\n  type: 'invoke',\n  params: [Object],\n  messageId: 8\n}\n    at Object.maybeAppWasNotLaunched (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/errors/longreads/failedToReachTheApp.js:22:10)\n    at TesterConnectionHandler.handle (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/handlers/TesterConnectionHandler.js:32:31)\n    at DetoxConnection._onMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/src/server/DetoxConnection.js:76:23)\n    at WebSocket.emit (node:events:508:28)\n    at Receiver.receiverOnMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1070:20)\n    at Receiver.emit (node:events:508:28)\n    at Receiver.dataMessage (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:517:14)\n    at Receiver.getData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:435:17)\n    at Receiver.startLoop (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:143:22)\n    at Receiver._write (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/receiver.js:78:10)\n    at writeOrBuffer (node:internal/streams/writable:570:12)\n    at _write (node:internal/streams/writable:499:10)\n    at Writable.write (node:internal/streams/writable:508:10)\n    at Socket.socketOnData (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/detox/node_modules/ws/lib/websocket.js:1164:35)\n    at Socket.emit (node:events:508:28)\n    at addChunk (node:internal/streams/readable:559:12)"}},"messageId":8}
+   
+19:13:48.824 detox[60506] i Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 8
+}
+19:13:48.824 detox[60506] E expect element to exist
+  error: Detox can't seem to connect to the test app(s)!
+  
+  HINT: 
+  
+  Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+  Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+  
+  ---
+  The following package could not be delivered:
+  
+  {
+    type: 'invoke',
+    params: [Object],
+    messageId: 8
+  }
+      at Object.toExist (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js:78:49)
+      at Generator.next (<anonymous>)
+      at asyncGeneratorStep (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at /Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at new Promise (<anonymous>)
+      at Object.<anonymous> (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+      at Promise.then.completed (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:298:28)
+      at new Promise (<anonymous>)
+      at callAsyncCircusFn (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/utils.js:231:10)
+      at _callCircusTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:316:40)
+      at _runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:252:3)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:126:9)
+      at _runTestsForDescribeBlock (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:121:9)
+      at run (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/run.js:71:3)
+      at runAndTransformResultsToJestFormat (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+      at jestAdapter (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+      at runTestInternal (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:367:16)
+      at runTest (/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/node_modules/jest-runner/build/runTest.js:444:34)
+19:13:48.824 detox[60506] i Test attempted: Detox can't seem to connect to the test app(s)!
+
+HINT: 
+
+Have you forgotten to call 'device.launchApp()' in the beginning of your test?
+Refer to our troubleshooting guide, for full details: https://wix.github.io/Detox/docs/troubleshooting/running-tests#tests-execution-hangs
+
+---
+The following package could not be delivered:
+
+{
+  type: 'invoke',
+  params: [Object],
+  messageId: 8
+}
+19:13:48.824 detox[60506] E test_fn
+19:13:48.824 detox[60506] B onTestDone
+  args: ({"title":"should show empty list message - using native element interactions","fullName":"Counter and Todo Tests should show empty list message - using native element interactions","status":"passed","invocations":1})
+19:13:48.824 detox[60506] i stopping ADBLogcatRecording
+19:13:48.846 detox[60506] i /sdcard/191343606_6.log: 1 file pulled, 0 skipped. 2.0 MB/s (3187 bytes in 0.002s)
+
+19:13:48.847 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "rm  \"/sdcard/191343606_6.log\""
+19:13:48.875 detox[60506] i 
+19:13:49.123 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell du /sdcard/191343606_7.log
+19:13:49.157 detox[60506] i 4	/sdcard/191343606_7.log
+
+19:13:49.157 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "date +\"%m-%d %T.000\""
+19:13:49.183 detox[60506] i 12-26 13:54:12.000
+
+19:13:49.185 detox[60506] i sending SIGINT to: /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell logcat -T "12-26 13:54:11.000" -f /sdcard/191343606_7.log
+19:13:49.185 detox[60506] i /Users/lucky/Library/Android/sdk/platform-tools/adb -s emulator-5554 shell "logcat -T \"12-26 13:54:11.000\" -f /sdcard/191343606_7.log" terminated with SIGINT
+19:13:49.185 detox[60506] E onTestDone
+19:13:49.186 detox[60506] E should show empty list message - using native element interactions
+19:13:49.186 detox[60506] i Counter and Todo Tests: should show empty list message - using native element interactions [OK]
+19:13:49.186 detox[60506] B afterAll
+19:13:49.186 detox[60506] E afterAll
+19:13:49.186 detox[60506] B onRunDescribeFinish
+  args: ({"name":"Counter and Todo Tests"})
+19:13:49.186 detox[60506] E onRunDescribeFinish
+19:13:49.186 detox[60506] E Counter and Todo Tests
+19:13:49.186 detox[60506] B onRunDescribeFinish
+  args: ({"name":"ROOT_DESCRIBE_BLOCK"})
+19:13:49.187 detox[60506] E onRunDescribeFinish
+19:13:49.187 detox[60506] E run the tests
+19:13:49.187 detox[60506] B tear down environment
+19:13:49.188 detox[60506] B onBeforeCleanup
+  args: ()
+19:13:49.188 detox[60506] i saving ADBLogcatRecording to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should show empty list message - using native element interactions/device.log
+19:13:49.188 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 pull "/sdcard/191343606_7.log" "artifacts/android.emu.debug.2025-12-26 13-43-43Z/✓ Counter and Todo Tests should show empty list message - using native element interactions/device.log"
+19:13:49.210 detox[60506] i /sdcard/191343606_7.log: 1 file pulled, 0 skipped. 4.1 MB/s (4679 bytes in 0.001s)
+
+19:13:49.210 detox[60506] i "/Users/lucky/Library/Android/sdk/platform-tools/adb" -s emulator-5554 shell "rm  \"/sdcard/191343606_7.log\""
+19:13:49.238 detox[60506] i 
+19:13:49.238 detox[60506] i saving FileArtifact to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/detox_pid_60506.json.log { append: true }
+19:13:49.238 detox[60506] i saving FileArtifact to: artifacts/android.emu.debug.2025-12-26 13-43-43Z/detox_pid_60506.log { append: true }
+19:13:49.238 detox[60506] E onBeforeCleanup
+19:13:49.239 detox[60505] i tester exited session b59f7e1e-f696-006f-67e1-5ae67627fe9d
+19:13:49.239 detox[60506] i dispatching event to  primary-60505 /tmp/detox.primary-60505  :  deallocateDevice , {
+  deviceCookie: {
+    id: 'emulator-5554',
+    adbName: 'emulator-5554',
+    name: 'emulator-5554 (Pixel_5_API_31)'
+  }
+}
+19:13:49.240 detox[60505] E connection :62537<->:62538
+19:13:49.240 detox[60505] i received event of :  deallocateDevice {
+  deviceCookie: {
+    id: 'emulator-5554',
+    adbName: 'emulator-5554',
+    name: 'emulator-5554 (Pixel_5_API_31)'
+  }
+}
+19:13:49.240 detox[60505] B free: emulator-5554
+  data: {}
+19:13:49.241 detox[60505] E free: emulator-5554
+19:13:49.241 detox[60505] i dispatching event to socket  :  deallocateDeviceDone {}
+19:13:49.241 detox[60506] i ## received events ##
+19:13:49.241 detox[60506] i detected event deallocateDeviceDone {}
+19:13:49.241 detox[60506] E tear down environment
+19:13:49.241 detox[60506] E e2e/starter.test.js
+19:13:49.243 detox[60506] i dispatching event to  primary-60505 /tmp/detox.primary-60505  :  reportTestResults , {
+  testResults: [
+    {
+      success: true,
+      testFilePath: '/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js',
+      testExecError: undefined,
+      isPermanentFailure: false
+    }
+  ]
+}
+19:13:49.244 detox[60505] i received event of :  reportTestResults {
+  testResults: [
+    {
+      success: true,
+      testFilePath: '/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+19:13:49.244 detox[60505] i dispatching event to socket  :  reportTestResultsDone {
+  testResults: [
+    {
+      success: true,
+      testFilePath: '/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+19:13:49.244 detox[60505] i broadcasting event to all known sockets listening to  /tmp/detox.primary-60505  :   sessionStateUpdate {
+  testResults: [
+    {
+      success: true,
+      testFilePath: '/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+19:13:49.244 detox[60506] i ## received events ##
+19:13:49.244 detox[60506] i detected event reportTestResultsDone {
+  testResults: [
+    {
+      success: true,
+      testFilePath: '/Users/lucky/Documents/KarateCode/AndroidCode/DetoxApp/e2e/starter.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+19:13:49.245 detox[60505] i socket disconnected secondary-60506
+19:13:49.245 detox[60506] i connection closed primary-60505 /tmp/detox.primary-60505 0 tries remaining of 0
+19:13:49.245 detox[60506] i secondary-60506 exceeded connection rety amount of  or stopRetrying flag set.
+19:13:49.355 detox[60505] E DETOX_SKIP_POSTINSTALL="1" jest --config e2e/jest.config.js
+19:13:49.355 detox[60505] B cleanup
+  args: ()
+19:13:49.356 detox[60505] E cleanup
+19:13:49.356 detox[60505] i Detox server has been closed gracefully
+19:13:49.357 detox[60505] E node_modules/.bin/detox test --configuration android.emu.debug --record-logs all

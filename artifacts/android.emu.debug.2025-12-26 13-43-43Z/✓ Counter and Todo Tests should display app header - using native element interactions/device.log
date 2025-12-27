@@ -1,0 +1,254 @@
+--------- beginning of main
+12-26 13:46:19.059 16145 16170 D EGL_emulation: app_time_stats: avg=24229.90ms min=125.72ms max=48334.07ms count=2
+12-26 13:46:19.880   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:46:20.156 18688 18688 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 13:46:20.164 18688 18688 I AndroidRuntime: Using default boot image
+12-26 13:46:20.164 18688 18688 I AndroidRuntime: Leaving lock profiling enabled
+12-26 13:46:20.165 18688 18688 W libc    : Access denied finding property "odsign.verification.success"
+12-26 13:46:20.159 18688 18688 W app_process: type=1400 audit(0.0:284): avc: denied { read } for name="u:object_r:odsign_prop:s0" dev="tmpfs" ino=196 scontext=u:r:shell:s0 tcontext=u:object_r:odsign_prop:s0 tclass=file permissive=0
+12-26 13:46:20.169 18688 18688 W app_process: ART APEX data files are untrusted.
+12-26 13:46:20.169 18688 18688 I app_process: Core platform API reporting enabled, enforcing=false
+12-26 13:46:20.299 18688 18688 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-26 13:46:20.300 18688 18688 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt68l.dat
+12-26 13:46:20.350 18688 18688 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+--------- beginning of system
+12-26 13:46:20.357   538  2359 W ActivityManager: Unable to find instrumentation info for: ComponentInfo{com.detoxapp.rnplay.test/androidx.test.runner.AndroidJUnitRunner}
+12-26 13:46:20.360 18688 18688 I app_process: System.exit called, status: 1
+12-26 13:46:20.360 18688 18688 I AndroidRuntime: VM exiting with result code 1.
+--------- beginning of kernel
+12-26 13:46:25.061   180   180 I logd    : logdr: UID=2000 GID=2000 PID=18705 b tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-26 13:46:28.069   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:46:36.006   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:46:43.940   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:46:51.877   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:46:51.906   349   349 E android.hardware.power.stats@1.0-service-mock: Failed to getEnergyData
+12-26 13:46:59.818   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:47:00.054   813   881 D EGL_emulation: app_time_stats: avg=56546.34ms min=56546.34ms max=56546.34ms count=1
+12-26 13:47:08.011   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:47:15.940   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:47:16.266   538  2359 D WifiNl80211Manager: Scan result ready event
+12-26 13:47:16.268   538  2359 D WifiNative: Scan result ready event
+12-26 13:47:19.099 16145 16170 D EGL_emulation: app_time_stats: avg=60039.77ms min=60039.77ms max=60039.77ms count=1
+12-26 13:47:23.875   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:47:30.454  8733  8774 W ProcessReaper: Memory state is: 125
+12-26 13:47:31.816   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:47:40.036   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:47:45.862  8733  8733 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-26 13:47:45.862  8733  8733 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-26 13:47:47.940   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:47:53.263 17928 18360 W InstanceID: Instance ID SDK is deprecated, com.android.chrome should update to use Firebase Instance ID
+12-26 13:47:55.881   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:48:00.128   813   881 D EGL_emulation: app_time_stats: avg=60073.84ms min=60073.84ms max=60073.84ms count=1
+12-26 13:48:03.550   813   881 D EGL_emulation: app_time_stats: avg=3418.50ms min=3418.50ms max=3418.50ms count=1
+12-26 13:48:03.814   797   797 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-26 13:48:07.723 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.727 18718 18718 W service : type=1400 audit(0.0:285): avc: denied { call } for scontext=u:r:shell:s0 tcontext=u:r:hal_identity_default:s0 tclass=binder permissive=0
+12-26 13:48:07.738 18718 18718 I binder  : 18718:18718 transaction failed 29201/-1, size 0-0 line 2732
+12-26 13:48:07.727 18718 18718 W service : type=1400 audit(0.0:286): avc: denied { call } for scontext=u:r:shell:s0 tcontext=u:r:hal_light_default:s0 tclass=binder permissive=0
+12-26 13:48:07.731 18718 18718 W service : type=1400 audit(0.0:287): avc: denied { call } for scontext=u:r:shell:s0 tcontext=u:r:hal_power_default:s0 tclass=binder permissive=0
+12-26 13:48:07.739 18718 18718 I binder  : 18718:18718 transaction failed 29201/-1, size 0-0 line 2732
+12-26 13:48:07.739 18718 18718 I binder  : 18718:18718 transaction failed 29201/-1, size 0-0 line 2732
+12-26 13:48:07.739 18718 18718 I binder  : 18718:18718 transaction failed 29201/-1, size 0-0 line 2732
+12-26 13:48:07.731 18718 18718 W service : type=1400 audit(0.0:288): avc: denied { call } for scontext=u:r:shell:s0 tcontext=u:r:hal_rebootescrow_default:s0 tclass=binder permissive=0
+12-26 13:48:07.731 18718 18718 W service : type=1400 audit(0.0:289): avc: denied { call } for scontext=u:r:shell:s0 tcontext=u:r:hal_vibrator_default:s0 tclass=binder permissive=0
+12-26 13:48:07.731 18718 18718 W service : type=1400 audit(0.0:290): avc: denied { call } for scontext=u:r:shell:s0 tcontext=u:r:hal_vibrator_default:s0 tclass=binder permissive=0
+12-26 13:48:07.740 18718 18718 I binder  : 18718:18718 transaction failed 29201/-1, size 0-0 line 2732
+12-26 13:48:07.740 18718 18718 I binder  : 18718:18718 transaction failed 29201/-1, size 0-0 line 2732
+12-26 13:48:07.746   176   176 E SELinux : avc:  denied  { find } for pid=18718 uid=2000 name=android.service.gatekeeper.IGateKeeperService scontext=u:r:shell:s0 tcontext=u:object_r:gatekeeper_service:s0 tclass=service_manager permissive=0
+12-26 13:48:07.747 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.762 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.764 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.768 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.778 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.779 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.780 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.783 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.783 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.785   176   176 E SELinux : avc:  denied  { find } for pid=18718 uid=2000 name=dnsresolver scontext=u:r:shell:s0 tcontext=u:object_r:dnsresolver_service:s0 tclass=service_manager permissive=0
+12-26 13:48:07.795 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.801 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.807   176   176 E SELinux : avc:  denied  { find } for pid=18718 uid=2000 name=incident scontext=u:r:shell:s0 tcontext=u:object_r:incident_service:s0 tclass=service_manager permissive=0
+12-26 13:48:07.814   176   176 E SELinux : avc:  denied  { find } for pid=18718 uid=2000 name=installd scontext=u:r:shell:s0 tcontext=u:object_r:installd_service:s0 tclass=service_manager permissive=0
+12-26 13:48:07.820 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.822 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.869 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.872   176   176 E SELinux : avc:  denied  { find } for pid=18718 uid=2000 name=netd scontext=u:r:shell:s0 tcontext=u:object_r:netd_service:s0 tclass=service_manager permissive=0
+12-26 13:48:07.876 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.885 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.888 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.895 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.906 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.918   176   176 E SELinux : avc:  denied  { find } for pid=18718 uid=2000 name=suspend_control scontext=u:r:shell:s0 tcontext=u:object_r:system_suspend_control_service:s0 tclass=service_manager permissive=0
+12-26 13:48:07.918   176   176 E SELinux : avc:  denied  { find } for pid=18718 uid=2000 name=suspend_control_internal scontext=u:r:shell:s0 tcontext=u:object_r:system_suspend_control_internal_service:s0 tclass=service_manager permissive=0
+12-26 13:48:07.919 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.923 18718 18718 E Parcel  : Reading a NULL string not supported here.
+12-26 13:48:07.938   176   176 E SELinux : avc:  denied  { find } for pid=18718 uid=2000 name=vold scontext=u:r:shell:s0 tcontext=u:object_r:vold_service:s0 tclass=service_manager permissive=0
+12-26 13:48:07.945 18718 18718 W audit   : audit_lost=14 audit_rate_limit=5 audit_backlog_limit=64
+12-26 13:48:07.945 18718 18718 E audit   : rate limit exceeded
+12-26 13:48:07.945 18718 18718 I binder  : 18718:18718 transaction failed 29201/-1, size 0-0 line 2732
+12-26 13:48:09.176  8733  8733 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-26 13:48:09.277   538   606 I PackageManager: Integrity check passed for file:///data/app/vmdl1694833941.tmp
+12-26 13:48:09.283   538   585 I ActivityManager: Force stopping com.detoxapp appid=10163 user=-1: installPackageLI
+12-26 13:48:09.286   538   606 I PackageManager: Update package com.detoxapp code path from /data/app/~~KMje0eVtTkdHV3LRqQ9D0Q==/com.detoxapp-inxIbHWyYIr98fTqzituFQ== to /data/app/~~cvdn2QbwPCmvGHpeg6nYag==/com.detoxapp-dHRv1mwdf_tYGa39RvxxSw==; Retain data and using new
+12-26 13:48:09.298   538   606 I PackageManager: Permission ownership changed. Updating all permissions.
+12-26 13:48:09.330   538   606 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 13:48:09.330   538   606 D PackageManager: Clear ephemeral installer activity
+12-26 13:48:09.331  3271  3271 I logd    : start watching /data/system/packages.list ...
+12-26 13:48:09.332  3271  3271 I logd    : ReadPackageList, total packages: 157
+12-26 13:48:09.363   397  2886 E installd: Couldn't opendir /data/app/vmdl1694833941.tmp: No such file or directory
+12-26 13:48:09.363   397  2886 E installd: Failed to delete /data/app/vmdl1694833941.tmp: No such file or directory
+12-26 13:48:09.364   538   606 I ActivityManager: Force stopping com.detoxapp appid=10163 user=0: pkg removed
+12-26 13:48:09.421  1521  1521 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.detoxapp. Reason: package android.intent.action.PACKAGE_REMOVED
+12-26 13:48:09.425   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-26 13:48:09.425   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-26 13:48:09.425   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-26 13:48:09.427   538   659 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-26 13:48:09.472 17255 17255 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_REMOVED
+12-26 13:48:09.478   323   323 I netd    : trafficSetNetPermForUids(4, [10163]) <0.48ms>
+12-26 13:48:09.486   538   606 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10163; state: DISABLED
+12-26 13:48:09.519   538   574 D CompanionDeviceManagerService: onPackageModified(packageName = com.detoxapp)
+12-26 13:48:09.521   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-26 13:48:09.524  1521  1521 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.detoxapp. Reason: package android.intent.action.PACKAGE_ADDED
+12-26 13:48:09.534 17255 17255 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-26 13:48:09.534 17255 17255 D MediaPlayerList: Name of package changed: com.detoxapp
+12-26 13:48:09.535   538   659 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-26 13:48:09.549   538   538 I Telecom : CarModeTracker: Package com.detoxapp is not tracked.: SSH.oR@AYE
+12-26 13:48:09.552   538   538 I Telecom : InCallController: updateCarModeForConnections: car mode apps: : SSH.oR@AYE
+12-26 13:48:09.560  1535  1535 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.detoxapp flg=0x4000010 (has extras) }
+12-26 13:48:09.560   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-26 13:48:09.561   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-26 13:48:09.561   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-26 13:48:09.561   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-26 13:48:09.561   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-26 13:48:09.561   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-26 13:48:09.561   538   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.detoxapp flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-26 13:48:09.585 17661 17670 I .apps.wellbein: Background concurrent copying GC freed 4680(365KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3851KB/7702KB, paused 66us,216us total 171.968ms
+12-26 13:48:09.593 16145 16154 I s.nexuslaunche: Background concurrent copying GC freed 23107(880KB) AllocSpace objects, 11(612KB) LOS objects, 49% free, 4539KB/9079KB, paused 58us,6.099ms total 217.516ms
+12-26 13:48:09.625  1028  1028 D CarrierSvcBindHelper: No carrier app for: 0
+12-26 13:48:09.626 17989 18735 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-26 13:48:09.638   323   323 I netd    : trafficSetNetPermForUids(4, [10163]) <0.08ms>
+12-26 13:48:09.648  1028  1028 D CarrierSvcBindHelper: No carrier app for: 0
+12-26 13:48:09.657  1535  1535 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.detoxapp flg=0x4000010 (has extras) }
+12-26 13:48:09.658  1535  1535 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.detoxapp flg=0x4000010 (has extras) }
+12-26 13:48:09.659   538   538 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AYI
+12-26 13:48:09.694   538   603 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~cvdn2QbwPCmvGHpeg6nYag==/com.detoxapp-dHRv1mwdf_tYGa39RvxxSw==/base.apk
+12-26 13:48:09.698 15494 15554 I PermissionControllerServiceImpl: Updating user sensitive for uid 10163
+12-26 13:48:09.733  1028  1028 D ImsResolver: maybeAddedImsService, packageName: com.detoxapp
+12-26 13:48:09.736  1028  1028 D CarrierConfigLoader: mHandler: EVENT_PACKAGE_CHANGED phoneId: 0
+12-26 13:48:09.738  8853 18748 I PackageIntentOperation: Feature flags not enabled, skipping. [CONTEXT service_id=258 ]
+12-26 13:48:09.744  1028  1040 I m.android.phon: Background concurrent copying GC freed 57483(3079KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3367KB/6735KB, paused 6.253ms,22us total 196.224ms
+12-26 13:48:09.751  8853 18753 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-26 13:48:09.751  8853 18747 I PackageIntentOperation: Feature flags not enabled, skipping. [CONTEXT service_id=258 ]
+12-26 13:48:09.802  8733 18763 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+12-26 13:48:09.807 16985 17090 W SearchServiceCore: Abort, client detached.
+12-26 13:48:09.807 16985 17090 W SearchServiceCore: Abort, client detached.
+12-26 13:48:09.808 16985 17090 W SearchServiceCore: Abort, client detached.
+12-26 13:48:09.826  8853  8853 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 13:48:09.826  8853  8853 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 13:48:09.827  8733  8784 W ChimeraUtils: Module com.google.android.gms.nearby_en has empty metadata display_name_string_id
+12-26 13:48:09.829  8853 18751 W SQLiteLog: (28) double-quoted string literal: "com.detoxapp"
+12-26 13:48:09.853  8733  8784 W ChimeraUtils: Module com.google.android.gms.nearby_en has empty metadata display_name_string_id
+12-26 13:48:09.859  8853  8853 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 13:48:09.860   538   548 I system_server: Background young concurrent copying GC freed 342473(16MB) AllocSpace objects, 64(4544KB) LOS objects, 45% free, 21MB/38MB, paused 2.422ms,124us total 237.856ms
+12-26 13:48:09.862  8853  8921 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
+12-26 13:48:09.864  8853  8853 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-26 13:48:09.864  8853  8853 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-26 13:48:09.907 16145 16170 D EGL_emulation: app_time_stats: avg=50806.73ms min=50806.73ms max=50806.73ms count=1
+12-26 13:48:09.935  8853  8917 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-26 13:48:09.938  8853 10271 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-26 13:48:09.952   538   603 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~cvdn2QbwPCmvGHpeg6nYag==/com.detoxapp-dHRv1mwdf_tYGa39RvxxSw==/base.apk
+12-26 13:48:09.974  8853 10271 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-26 13:48:09.980  8853 10271 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-26 13:48:09.984  8853 10271 I Icing   : Indexing done com.google.android.gms-apps
+12-26 13:48:10.170   538  2781 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.detoxapp/.MainActivity} from uid 2000
+12-26 13:48:10.175   538  2781 W ActivityTaskManager: Can't find TaskDisplayArea to determine support for multi window. Task id=32 attached=false
+12-26 13:48:10.180   538  2781 D CompatibilityChangeReporter: Compat change id reported: 174042980; UID 10163; state: DISABLED
+12-26 13:48:10.182   538  2781 D CompatibilityChangeReporter: Compat change id reported: 184838306; UID 10163; state: DISABLED
+12-26 13:48:10.187   538  2781 D CompatibilityChangeReporter: Compat change id reported: 185004937; UID 10163; state: DISABLED
+12-26 13:48:10.187   538  2781 D CompatibilityChangeReporter: Compat change id reported: 181136395; UID 10163; state: DISABLED
+12-26 13:48:10.188   538  2781 D CompatibilityChangeReporter: Compat change id reported: 174042936; UID 10163; state: DISABLED
+12-26 13:48:10.194   813   878 D PhoneStartingWindowTypeAlgorithm: preferredStartingWindowType newTask:true taskSwitch:true processRunning:false allowTaskSnapshot:true activityCreated:false useEmptySplashScreen:true legacySplashScreen:false topIsHome:false
+12-26 13:48:10.195   813   878 D StartingSurfaceDrawer: addSplashScreen com.detoxapp theme=7f0e0007 task=32 suggestType=3
+12-26 13:48:10.199   538   577 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10163; state: DISABLED
+12-26 13:48:10.201   538   577 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10163; state: DISABLED
+12-26 13:48:10.201   538   577 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10163; state: DISABLED
+12-26 13:48:10.202   538   577 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10163; state: ENABLED
+12-26 13:48:10.202   538   586 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10163; state: ENABLED
+12-26 13:48:10.206   813   878 D StartingSurfaceDrawer: addSplashScreen: creating context based on task Configuration {1.0 310mcc260mnc [en_US] ldltr sw392dp w392dp h750dp 440dpi nrml long port finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2148) mMaxBounds=Rect(0, 0 - 1080, 2280) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.1 fontWeightAdjustment=0} for splash screen
+12-26 13:48:10.208   813   878 D StartingSurfaceDrawer: addSplashScreen: apply overrideConfig{1.0 310mcc260mnc [en_US] ldltr sw392dp w392dp h750dp 440dpi nrml long port finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2148) mMaxBounds=Rect(0, 0 - 1080, 2280) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.1 fontWeightAdjustment=0} to starting window resId=17170960
+12-26 13:48:10.213   813   879 D StartingSurfaceDrawer: window attributes color: 0 icon null duration 0 brandImage null
+12-26 13:48:10.220   813   879 D SplashScreenView: Build android.window.SplashScreenView{b49670f V.E...... ......ID 0,0-0,0}
+12-26 13:48:10.220   813   879 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-26 13:48:10.220   813   879 D SplashScreenView: Branding: view: android.view.View{41a39c G.ED..... ......I. 0,0-0,0 #10204a6 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-26 13:48:10.220   813   879 D StartingSurfaceDrawer: fillViewWithIcon surfaceWindowView android.window.SplashScreenView{b49670f V.E...... ......ID 0,0-0,0}
+12-26 13:48:10.226   324   324 D Zygote  : Forked child process 18772
+12-26 13:48:10.227   538   586 I ActivityManager: Start proc 18772:com.detoxapp/u0a163 for pre-top-activity {com.detoxapp/com.detoxapp.MainActivity}
+12-26 13:48:10.243 18772 18772 I com.detoxapp: Late-enabling -Xcheck:jni
+12-26 13:48:10.257   340   418 D goldfish-address-space: claimShared: Ask to claim region [0x1edc88000 0x1ee5f0000]
+12-26 13:48:10.272   340   418 D goldfish-address-space: claimShared: Ask to claim region [0x1f1c38000 0x1f25a0000]
+12-26 13:48:10.286   340   418 D goldfish-address-space: claimShared: Ask to claim region [0x1f25a0000 0x1f2f08000]
+12-26 13:48:10.326  1535  1535 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-26 13:48:10.331  1535  1535 E HwDetectorWithState: a: 3
+12-26 13:48:10.357   538   876 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+12-26 13:48:10.358   538   876 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+12-26 13:48:10.366   538   538 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@e5e30aa
+12-26 13:48:10.392   386   423 I adbd    : jdwp connection from 18772
+12-26 13:48:10.392   813   881 D EGL_emulation: app_time_stats: avg=47247.11ms min=17.15ms max=188849.05ms count=4
+12-26 13:48:10.419   538  2359 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.419   538  2359 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.419   538  2359 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.419   538  2359 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.419   538  2359 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.419   538  2359 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.419   538  2359 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.419   538  2359 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.419   538  2359 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.420   538  2359 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.422   538  2359 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-26 13:48:10.435 16985 16985 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=83, right=0, bottom=132}
+12-26 13:48:10.436 16985 16985 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=83, right=0, bottom=132}
+12-26 13:48:10.455 18772 18772 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10163; state: ENABLED
+12-26 13:48:10.613 18772 18772 V GraphicsEnvironment: ANGLE Developer option for 'com.detoxapp' set to: 'default'
+12-26 13:48:10.613 18772 18772 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-26 13:48:10.615 18772 18772 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 13:48:10.615 18772 18772 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 13:48:10.631 18772 18772 W SoLoader: Initializing SoLoader: 0
+12-26 13:48:10.632 18772 18772 W SoLoader: Recording new base apk path: /data/app/~~cvdn2QbwPCmvGHpeg6nYag==/com.detoxapp-dHRv1mwdf_tYGa39RvxxSw==/base.apk
+12-26 13:48:10.632 18772 18772 W SoLoader: Previously recorded 0 base apk paths.
+12-26 13:48:10.632 18772 18772 I SoLoader: Preparing SO source: DirectorySoSource[root = /vendor/lib64 flags = 2]
+12-26 13:48:10.633 18772 18772 I SoLoader: Preparing SO source: DirectorySoSource[root = /system/lib64 flags = 2]
+12-26 13:48:10.633 18772 18772 I SoLoader: Preparing SO source: DirectApkSoSource[root = [/data/app/~~cvdn2QbwPCmvGHpeg6nYag==/com.detoxapp-dHRv1mwdf_tYGa39RvxxSw==/base.apk!/lib/arm64-v8a]]
+12-26 13:48:10.638 18772 18772 I SoLoader: Preparing SO source: ApplicationSoSource[DirectorySoSource[root = /data/app/~~cvdn2QbwPCmvGHpeg6nYag==/com.detoxapp-dHRv1mwdf_tYGa39RvxxSw==/lib/arm64 flags = 0]]
+12-26 13:48:10.638 18772 18772 I SoLoader: init finish: 4 SO sources prepared
+12-26 13:48:10.638 18772 18772 W SoLoader: SoLoader initialized: 8
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Entering merged library JNI_OnLoad.
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing 12 pre-merged libs (including stub)
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libfabricjni_so.  onload_func: 0x6d54b05f38
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libreact_devsupportjni_so.  onload_func: 0x6d54d0e81c
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libreact_featureflagsjni_so.  onload_func: 0x6d54d20b7c
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libreact_newarchdefaults_so.  onload_func: 0x6d54dc5f24
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x6d54fd8088
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x6d5501affc
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x6d5502b9f0
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register librninstance_so.  onload_func: 0x6d5506a62c
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libturbomodulejsijni_so.  onload_func: 0x6d551c7734
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libuimanagerjni_so.  onload_func: 0x6d551e06e8
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: Preparing to register libyoga_so.  onload_func: 0x6d551f016c
+12-26 13:48:10.663 18772 18772 D jni_lib_merge: About to register 11 actual methods.
+12-26 13:48:10.695 18772 18772 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-26 13:48:10.703 18772 18792 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-26 13:48:10.705 18772 18792 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-26 13:48:10.707 18772 18792 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-26 13:48:10.728 18772 18772 D jni_lib_merge: Entering merged library JNI_OnLoad.
+12-26 13:48:10.728 18772 18772 D jni_lib_merge: Preparing 4 pre-merged libs (including stub)
+12-26 13:48:10.728 18772 18772 D jni_lib_merge: Preparing to register libhermes_executor_so.  onload_func: 0x6d4cf80fa4
+12-26 13:48:10.728 18772 18772 D jni_lib_merge: Preparing to register libhermesinstancejni_so.  onload_func: 0x6d4cfba8b4

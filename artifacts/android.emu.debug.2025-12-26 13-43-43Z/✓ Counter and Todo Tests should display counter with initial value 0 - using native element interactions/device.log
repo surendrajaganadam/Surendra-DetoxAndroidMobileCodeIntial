@@ -1,0 +1,27 @@
+--------- beginning of system
+12-26 13:54:09.181   538  1176 D CompatibilityChangeReporter: Compat change id reported: 149924527; UID 2000; state: ENABLED
+12-26 13:54:09.181   538  1176 D CompatibilityChangeReporter: Compat change id reported: 132649864; UID 2000; state: DISABLED
+--------- beginning of main
+12-26 13:54:09.187  1521  6511 W MediaProvider: isAppCloneUserPair for user 0: false
+--------- beginning of kernel
+12-26 13:54:09.202   180   180 I logd    : logdr: UID=2000 GID=2000 PID=20167 b tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-26 13:54:09.214  8733 20110 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 31910 [CONTEXT service_id=218 ]
+12-26 13:54:09.222   538   654 I RoleService: Granting default roles...
+12-26 13:54:09.226  8733  8733 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-26 13:54:09.226  8733  8733 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-26 13:54:09.227 15494 20064 W Role    : Cannot get ApplicationInfo for default holder: com.google.android.contacts
+12-26 13:54:09.228 15494 20064 W Role    : Cannot get ApplicationInfo for default holder: com.google.android.as
+12-26 13:54:09.228  8733 20113 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 31910 [CONTEXT service_id=218 ]
+12-26 13:54:09.244 15494 20064 W Role    : Cannot get ApplicationInfo for default holder: com.google.android.as
+12-26 13:54:09.244 15494 20064 W Role    : Cannot get ApplicationInfo for default holder: com.google.android.as
+12-26 13:54:09.282 15494 20064 W Role    : Cannot get ApplicationInfo for default holder: com.google.android.as
+12-26 13:54:09.310 15494 20064 W Role    : Cannot get ApplicationInfo for default holder: com.google.android.as
+12-26 13:54:09.312 15494 20064 W Role    : Cannot get ApplicationInfo for default holder: com.google.android.as
+12-26 13:54:09.529 20169 20169 W logd    : SocketClient: write error (Broken pipe)
+12-26 13:54:09.550  1521  1774 W MediaProvider: isAppCloneUserPair for user 0: false
+12-26 13:54:09.562   180   180 I logd    : logdr: UID=2000 GID=2000 PID=20177 b tail=0 logMask=99 pid=0 start=1766737449000000000ns deadline=0ns
+12-26 13:54:09.571  8733 19496 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 31910 [CONTEXT service_id=218 ]
+12-26 13:54:09.574  8733 19957 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 31910 [CONTEXT service_id=218 ]
+12-26 13:54:09.601  1521  6511 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.shell
+12-26 13:54:09.612  8733 20113 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 31910 [CONTEXT service_id=218 ]
+12-26 13:54:09.614  8733 20110 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 31910 [CONTEXT service_id=218 ]

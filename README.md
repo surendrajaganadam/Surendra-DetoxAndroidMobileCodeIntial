@@ -1,97 +1,146 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# React Native Android App
 
-# Getting Started
+A clean, simple React Native Android application with a counter and todo list features.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Features
 
-## Step 1: Start Metro
+- ✅ Counter functionality (increment, decrement, reset)
+- ✅ Todo list (add and delete items)
+- ✅ Real-time state management
+- ✅ Clean UI with scroll view
+- ✅ Android-only (no iOS)
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## Quick Start
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### Prerequisites
 
-```sh
-# Using npm
+- **Node.js** v20 or higher
+- **Java JDK** 11 or higher
+- **Android SDK** (API level 28+)
+- **Android Emulator** or **Real Device**
+
+### Installation Steps
+
+#### 1. Install Dependencies
+```bash
+npm install
+```
+
+#### 2. Start Metro Bundler (Terminal 1)
+```bash
 npm start
-
-# OR using Yarn
-yarn start
 ```
 
-## Step 2: Build and run your app
-
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
+#### 3. Run the App (Terminal 2)
+```bash
 npm run android
-
-# OR using Yarn
-yarn android
 ```
 
-### iOS
+The app will build and launch automatically on your connected device or emulator.
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+## Available Commands
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
+```bash
+npm start              # Start Metro bundler
+npm run android        # Build and run app
+npm run lint          # Run ESLint
 ```
 
-Then, and every time you update your native dependencies, run:
+## How to Use the App
 
-```sh
-bundle exec pod install
+### Counter Section
+- Tap **+** to increment
+- Tap **-** to decrement
+- Tap **Reset** to set to 0
+
+### Todo List Section
+- Enter text in the input field
+- Tap **Add** to create a new item
+- Tap **✕** on an item to delete it
+
+## Troubleshooting
+
+### Metro bundler port in use
+```bash
+pkill -f "react-native start"
+npm start
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
+### Device not found
+```bash
+adb kill-server
+adb start-server
+adb devices
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+### Build fails
+```bash
+cd android && ./gradlew clean && cd ..
+npm run android
+```
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+### App won't start on device
+```bash
+adb logcat | grep -i error
+```
 
-## Step 3: Modify your app
+## Project Files
 
-Now that you have successfully run the app, let's make changes!
+- **App.tsx** - Main app component (all UI and logic)
+- **index.js** - App entry point
+- **android/** - Android native code
+- **package.json** - Dependencies and scripts
+- **app.json** - App configuration
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+## Making Changes
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+1. Edit **App.tsx** for UI or logic changes
+2. Press **R** twice in Metro terminal to reload
+3. App updates automatically
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## Environment Setup (For New Users)
 
-## Congratulations! :tada:
+### macOS
+```bash
+# Install Homebrew packages
+brew install node@20 openjdk@17
 
-You've successfully run and modified your React Native App. :partying_face:
+# Install Android Studio
+# https://developer.android.com/studio
 
-### Now what?
+# Set ANDROID_HOME
+export ANDROID_HOME=$HOME/Library/Android/sdk
+export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+```
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+### Linux (Ubuntu/Debian)
+```bash
+# Install Node and Java
+sudo apt-get install nodejs openjdk-17-jdk
 
-# Troubleshooting
+# Install Android Studio
+# https://developer.android.com/studio
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+# Set ANDROID_HOME
+export ANDROID_HOME=$HOME/Android/Sdk
+export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+```
 
-# Learn More
+### Windows
+- Download Node.js from https://nodejs.org/
+- Download JDK 17 from https://adoptium.net/
+- Download Android Studio from https://developer.android.com/studio/
+- Set ANDROID_HOME in Environment Variables
 
-To learn more about React Native, take a look at the following resources:
+## Resources
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- [React Native Documentation](https://reactnative.dev)
+- [Android Developer Guide](https://developer.android.com/docs)
+- [React Native Android Setup](https://reactnative.dev/docs/android-native-modules)
+
+## Notes
+
+- Android-only application (no iOS support)
+- Requires Android API 28 or higher
+- Uses React Native 0.83.1
+- Written in TypeScript

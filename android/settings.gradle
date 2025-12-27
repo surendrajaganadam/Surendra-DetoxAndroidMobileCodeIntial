@@ -3,4 +3,6 @@ plugins { id("com.facebook.react.settings") }
 extensions.configure(com.facebook.react.ReactSettingsExtension){ ex -> ex.autolinkLibrariesFromCommand() }
 rootProject.name = 'DetoxApp'
 include ':app'
+include ':detox'
+project(':detox').projectDir = new File(rootDir, '../node_modules/detox/android/detox')
 includeBuild('../node_modules/@react-native/gradle-plugin')
